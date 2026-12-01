@@ -1,8 +1,8 @@
 {
-  "name": "bucket",
-  "version": "0.1.7",
+  "name": "topshelf",
+  "version": "0.1.8",
   "private": true,
-  "description": "TopShelf is an always-available desktop shelf with a KuroCat companion.",
+  "description": "TopShelf is an always-available desktop shelf with a built-in desktop companion.",
   "author": "TopShelf contributors",
   "license": "MIT",
   "engines": {
@@ -41,7 +41,8 @@
       "src/**/*",
       "assets/**/*",
       "!assets/pets/skin-*",
-      "vendor/kurocat/LICENSE",
+      "vendor/companion-engine/LICENSE",
+      "THIRD_PARTY_NOTICES.md",
       "package.json"
     ],
     "win": {

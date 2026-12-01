@@ -1,15 +1,15 @@
 'use strict';
 
 const {
-  KuroCatEngine,
+  DesktopCompanionEngine,
   DEFAULT_TAIL_KEY_IDS,
   ORANGE_TABBY_CONFIG,
   catAudio
-} = window.TopShelfKuroCat;
+} = window.TopShelfCompanion;
 
 const api = window.bucket;
 const canvas = document.getElementById('petCanvas');
-const engine = new KuroCatEngine(canvas, { embedded: false });
+const engine = new DesktopCompanionEngine(canvas, { embedded: false });
 
 let clickThrough = true;
 let pointer = null;

@@ -5,12 +5,12 @@ const path = require('node:path');
 const esbuild = require('esbuild');
 
 const root = path.resolve(__dirname, '..');
-const audioSource = path.join(root, 'vendor', 'kurocat', 'src', 'audio.ts');
-const typingDir = path.join(root, 'vendor', 'kurocat', 'src', 'assets', 'audio', 'typing');
+const audioSource = path.join(root, 'vendor', 'companion-engine', 'src', 'audio.ts');
+const typingDir = path.join(root, 'vendor', 'companion-engine', 'src', 'assets', 'audio', 'typing');
 
 function audioSourcesPlugin() {
   return {
-    name: 'kurocat-audio-sources',
+    name: 'companion-audio-sources',
     setup(build) {
       build.onLoad({ filter: /audio\.ts$/ }, (args) => {
         if (path.resolve(args.path) !== audioSource) return null;
@@ -48,13 +48,13 @@ function audioSourcesPlugin() {
 }
 
 async function build() {
-  const outfile = path.join(root, 'src', 'renderer', 'kurocat', 'pet-engine.js');
+  const outfile = path.join(root, 'src', 'renderer', 'companion', 'pet-engine.js');
   await esbuild.build({
-    entryPoints: [path.join(root, 'src', 'renderer', 'kurocat', 'pet-engine-entry.ts')],
+    entryPoints: [path.join(root, 'src', 'renderer', 'companion', 'pet-engine-entry.ts')],
     outfile,
     bundle: true,
     format: 'iife',
-    globalName: 'TopShelfKuroCat',
+    globalName: 'TopShelfCompanion',
     platform: 'browser',
     target: ['chrome120'],
     charset: 'utf8',
