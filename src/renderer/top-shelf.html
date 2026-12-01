@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' file: data:;">
+  <title>bucket shelf</title>
+  <link rel="stylesheet" href="top-shelf.css">
+</head>
+<body>
+  <div class="shelf-root" id="shelfRoot" data-mode="collapsed" data-edge="top">
+    <button class="edge-sensor" id="edgeSensor" type="button" aria-label="展开文件架" aria-expanded="false">
+      <span class="edge-sensor-line" aria-hidden="true"></span>
+    </button>
+
+    <main class="shelf-stage" id="shelfStage" aria-label="悬浮文件架">
+      <section class="shelf-bar">
+        <div class="bar-drag-strip" aria-hidden="true"></div>
+        <div class="brand-drag-zone" title="拖动文件架并吸附到屏幕边缘">
+          <img class="brand-logo" src="../../assets/logo.svg" alt="" draggable="false">
+          <span class="brand-name">bucket</span>
+          <span class="drag-grip" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+
+        <div class="shelf-folders" id="shelfFolders"></div>
+
+        <div class="shelf-actions">
+          <button class="bar-action" type="button" data-action="add">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14"></path>
+            </svg>
+            <span>添加</span>
+          </button>
+          <button class="bar-action" type="button" data-action="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m20 20-4-4"></path>
+            </svg>
+            <span>搜索</span>
+          </button>
+          <button class="bar-action" type="button" data-action="settings">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h8M16 7h4M4 17h4M12 17h8"></path>
+              <circle cx="14" cy="7" r="2"></circle>
+              <circle cx="9" cy="17" r="2"></circle>
+            </svg>
+            <span>设置</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <section class="manage-view" id="manageView" aria-label="文件管理" hidden>
+      <div class="manage-panel">
+        <header class="manage-header">
+          <div class="manage-brand">
+            <img src="../../assets/logo.svg" alt="" draggable="false">
+            <h1 id="manageTitle">TopShelf</h1>
+          </div>
+
+          <label class="manage-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m20 20-4-4"></path>
+            </svg>
+            <span class="sr-only">搜索文件</span>
+            <input id="manageSearchInput" type="search" placeholder="搜索文件" autocomplete="off" spellcheck="false">
+          </label>
+
+          <button class="manage-close" id="closeManageButton" type="button" aria-label="关闭管理页">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="m6 6 12 12M18 6 6 18"></path>
+            </svg>
+          </button>
+        </header>
+
+        <div class="manage-body">
+          <div class="manage-list" id="manageList"></div>
+          <div class="manage-empty" id="manageEmpty" hidden>
+            <strong>没有文件</strong>
+            <button type="button" data-manage-add>添加文件</button>
+          </div>
+        </div>
+
+        <footer class="manage-footer">
+          <span id="manageCount">0 个文件</span>
+          <button type="button" data-manage-add>添加文件</button>
+        </footer>
+      </div>
+    </section>
+
+    <section class="settings-view" id="settingsView" aria-label="文件夹整理设置" hidden>
+      <div class="settings-card">
+        <header class="settings-header">
+          <div>
+            <h1>文件夹整理设置</h1>
+          </div>
+          <button class="settings-close" id="closeSettingsButton" type="button" aria-label="关闭设置">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="m6 6 12 12M18 6 6 18"></path>
+            </svg>
+          </button>
+        </header>
+
+        <div class="settings-body">
+          <aside class="settings-sidebar">
+            <p class="sidebar-label">顶部文件夹</p>
+            <div class="settings-groups" id="settingsGroups"></div>
+            <div class="settings-sidebar-footer">
+              <label class="shelf-hover-setting">
+                <span class="hover-setting-copy">
+                  <strong>悬停弹出</strong>
+                </span>
+                <span class="toggle-switch">
+                  <input id="shelfHoverToggle" type="checkbox" checked>
+                  <span aria-hidden="true"></span>
+                </span>
+              </label>
+
+              <section class="pet-settings" aria-labelledby="petSettingsLabel">
+                <div class="pet-settings-header">
+                  <strong id="petSettingsLabel">桌面伙伴</strong>
+                  <label class="toggle-switch">
+                    <input id="petEnabledToggle" type="checkbox" checked aria-label="显示桌面伙伴">
+                    <span aria-hidden="true"></span>
+                  </label>
+                </div>
+              </section>
+            </div>
+          </aside>
+
+          <div class="settings-content">
+            <div class="group-heading">
+              <h2 id="settingsGroupName">工作项目</h2>
+            </div>
+
+            <section class="setting-block">
+              <label>存放位置</label>
+              <button class="path-row" id="changePathButton" type="button">
+                <span class="path-leading">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3.5 7.5h6l2-2h9v13h-17z"></path>
+                  </svg>
+                  <span id="groupPathText">尚未选择存放位置</span>
+                </span>
+                <span class="path-change">更改…</span>
+              </button>
+            </section>
+
+            <section class="setting-block">
+              <label for="groupContentSelect">整理内容</label>
+              <select class="content-select" id="groupContentSelect">
+                <option value="all">全部文件</option>
+                <option value="documents">工作文档</option>
+                <option value="common">常用文档</option>
+                <option value="design">设计素材</option>
+                <option value="pinned">已钉选文件</option>
+              </select>
+            </section>
+
+            <section class="setting-block">
+              <span class="block-label">拖入后的操作</span>
+              <div class="drop-actions" role="group" aria-label="拖入后的操作">
+                <button type="button" data-drop-action="move">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6"></path>
+                  </svg>
+                  移动到此文件夹
+                </button>
+                <button type="button" data-drop-action="copy">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+                    <rect x="8" y="8" width="11" height="11" rx="2"></rect>
+                    <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path>
+                  </svg>
+                  复制并保留原文件
+                </button>
+              </div>
+            </section>
+
+            <section class="auto-organize-row">
+              <div>
+                <strong>自动整理</strong>
+              </div>
+              <label class="toggle-switch">
+                <input id="autoOrganizeToggle" type="checkbox" checked aria-label="自动整理">
+                <span aria-hidden="true"></span>
+              </label>
+            </section>
+          </div>
+        </div>
+
+        <footer class="settings-footer">
+          <button class="settings-done" id="settingsDoneButton" type="button">完成</button>
+        </footer>
+      </div>
+    </section>
+  </div>
+
+  <script src="top-shelf.js"></script>
+</body>
+</html>

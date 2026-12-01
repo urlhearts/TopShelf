@@ -1,0 +1,59 @@
+{
+  "name": "bucket",
+  "version": "0.1.7",
+  "private": true,
+  "description": "TopShelf is an always-available desktop shelf with a KuroCat companion.",
+  "author": "TopShelf contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build:pet": "node scripts/build-pet-engine.cjs",
+    "prestart": "npm run build:pet",
+    "start": "electron .",
+    "predist:win": "npm run build:pet",
+    "dist:win": "electron-builder --win portable --x64"
+  },
+  "main": "src/main/main.js",
+  "dependencies": {
+    "pinyin-pro": "^3.26.0",
+    "uiohook-napi": "^1.5.5"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.25.12"
+  },
+  "build": {
+    "appId": "com.topshelf.app",
+    "productName": "TopShelf",
+    "artifactName": "TopShelf-${version}-portable.${ext}",
+    "asar": true,
+    "npmRebuild": false,
+    "asarUnpack": [
+      "node_modules/uiohook-napi/**/*"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "!assets/pets/skin-*",
+      "vendor/kurocat/LICENSE",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/icon.png",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}

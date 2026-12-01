@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+
+body {
+  user-select: none;
+}
+
+.pet-window,
+#petCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#petCanvas {
+  outline: none;
+  touch-action: none;
+}

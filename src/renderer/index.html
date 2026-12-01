@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' file: data:;">
+  <title>bucket</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <div class="panel" id="panel">
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="6.6"></circle><path d="m20 20-3.9-3.9"></path>
+      </svg>
+      <input id="q" placeholder="搜索文件" autocomplete="off" spellcheck="false" aria-label="搜索文件">
+      <span class="count" id="count"></span>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="empty" id="empty" hidden>
+      <div class="empty-illus" aria-hidden="true">
+        <div class="e-sheet a"></div>
+        <div class="e-sheet b"></div>
+        <div class="e-folder"></div>
+      </div>
+      <h2>还没有文件</h2>
+      <button class="addbtn" data-add>添加文件</button>
+    </div>
+
+    <div class="foot">
+      <span id="status" role="status"></span>
+      <span class="kbds">
+        <kbd class="kbd">Esc</kbd> 关闭
+      </span>
+    </div>
+  </div>
+
+  <div class="dropveil" aria-hidden="true"><span>松手加入桶里</span></div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
