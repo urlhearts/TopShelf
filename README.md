@@ -21,7 +21,7 @@
 
 > **本仓库仅用于发布已构建的 Windows 程序和使用资料，不提供源码。**
 >
-> 官方下载只通过本仓库的 [Releases](https://github.com/urlhearts/TopShelf/releases) 提供。下载后请使用 `SHA256SUMS.txt` 校验文件完整性。
+> 官方下载通过本仓库的 [Releases](https://github.com/urlhearts/TopShelf/releases) 提供；下方另列第三方加速镜像，仅用于改善部分地区访问速度。下载后请使用 `SHA256SUMS.txt` 校验文件完整性。
 
 TopShelf 是一个 Windows 桌面文件架：把常用文件、文件夹、快捷方式和应用固定在一个半透明面板中，按 `F3` 显示或收起。默认还会启动桌面宠物「多多」，它独立于文件架运行，`F3` 的显示与收起不会影响宠物可见性、位置和动画。
 
@@ -37,6 +37,19 @@ TopShelf 是一个 Windows 桌面文件架：把常用文件、文件夹、快�
 | **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 108.05 MiB | [TopShelf-1.0.0-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-win-x64.zip) |
 
 校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/SHA256SUMS.txt)
+
+### 下载慢？使用加速镜像
+
+如果 GitHub 直链在部分地区速度较慢，可使用下面的第三方加速镜像。镜像只是转发本仓库 Release 文件，文件内容与官方一致；镜像服务可能限速、失效或临时不可用，**不替代官方源**。下载后请用 SHA256SUMS.txt 校验。
+
+| 文件 | 推荐镜像 | 备用镜像 |
+| --- | --- | --- |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-Setup-1.0.0.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-Setup-1.0.0.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-win-x64.zip) |
+| SHA-256 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/SHA256SUMS.txt) |
+
+> 截至 2026-12-11，推荐镜像 gh.nxnow.top 实测可返回与官方完全一致的文件内容。若镜像打不开或速度仍慢，请使用上方的 GitHub 官方链接。
 
 ### 应该选哪个？
 
