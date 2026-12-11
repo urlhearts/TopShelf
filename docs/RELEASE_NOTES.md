@@ -32,6 +32,16 @@
 | TopShelf-1.0.0-portable.exe | 83,256,528 | `8E220FFB4E4DD6D229B175088A426CC594FA4E8D285AB155B41A53AA331616B1` |
 | TopShelf-1.0.0-win-x64.zip | 113,303,258 | `BFED6FB133B284FA68BF9564056AD299B030FC4DEEA69AC8CDF42D23D6AC2147` |
 
+## 下载镜像
+
+GitHub 直链在部分地区可能较慢，可使用第三方加速镜像（文件仍来自本 Release）：
+
+- 安装版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-Setup-1.0.0.exe)
+- 便携版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-portable.exe)
+- ZIP 解压版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-win-x64.zip)
+- SHA-256 校验文件：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/SHA256SUMS.txt)
+
+镜像由第三方提供，可能限速或失效；下载后请用 SHA256SUMS.txt 校验 SHA-256。
 ## 已知说明
 
 - 单文件便携版每次启动需要自解压，启动速度慢于安装版和 ZIP 版。
