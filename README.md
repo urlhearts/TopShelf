@@ -25,6 +25,9 @@
     <img src="https://img.shields.io/badge/%F0%9F%93%96%20%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-24292f?style=for-the-badge" height="44" alt="使用指南">
   </a>
 </p>
+<p align="center">
+  <b>中文</b> &nbsp;|&nbsp; <a href="./README.en.md">English</a>
+</p>
 
 
 > **本仓库只发布已构建的 Windows 程序与使用资料，不提供源码。**
