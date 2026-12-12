@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.10-2ea44f" alt="Release v1.0.10"></a>
-  <img src="https://img.shields.io/badge/size-72.7%20MB-8957e5" alt="72.7 MB">
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.11-2ea44f" alt="Release v1.0.11"></a>
+  <img src="https://img.shields.io/badge/size-72.7%20MB-8957e5" alt="73.9 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.0.10-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.10">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.0.11-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.11">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -43,10 +43,22 @@
 ## 它是怎么工作的
 
 <p align="center">
-  <img src="./assets/readme/demo-shelf.gif" width="720" alt="TopShelf 文件架真实操作：空架、拖入应用、自动换行、搜索、深浅主题">
+  <img src="./assets/readme/demo-shelf.gif" width="720"
+    alt="按 F3 呼出 TopShelf，把 Chrome、Excel 和文件夹拖进文件架，拖动两个图标交换位置，再按 F3 收起">
   <br>
-  <sub>空架 → 拖入 10 个应用 → 自动换行 → 搜索 —— 全部是真实运行画面</sub>
+  <sub>真实操作：按 <code>F3</code> 呼出 -> 从桌面拖入文件 -> 拖动交换位置 -> 再按 <code>F3</code> 收起</sub>
 </p>
+
+看不懂动画？四步就够了：
+
+| 步骤 | 你做的事 | 会发生什么 |
+| :---: | :--- | :--- |
+| **1 呼出** | 在任何界面按一下 `F3` | 文件架从屏幕右上角出现，固定在最上层；不抢焦点，不打断你正在打的字 |
+| **2 拖入** | 从桌面把文件、文件夹、`.exe`、压缩包直接拖进面板 | 面板整块高亮，松手即加入；只记录路径，原文件不移动、不复制 |
+| **3 整理** | 5 列自动排列，第 6 个换到第二行 | 拖动任意两个图标就能交换位置，顺序自动保存，下次打开还是你排好的样子 |
+| **4 收起** | 再按一次 `F3`，或点右上角 `×` | 面板整体隐藏，网页、输入框、滚动条立刻恢复正常，不留透明拦截层 |
+
+> 它不是弹窗：点网页、滚动、输入、`Alt+Tab` 都不会让文件架消失——只有 `F3`、右上角 `×` 或托盘的「收起文件架」才会。
 
 ---
 
@@ -65,15 +77,15 @@
 
 ---
 
-## 下载 v1.0.10
+## 下载 v1.0.11
 
 | 版本 | 适合场景 | 大小 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 72.74 MiB | [TopShelf-Setup-1.0.10.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-Setup-1.0.10.exe) |
-| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 72.53 MiB | [TopShelf-1.0.10-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-portable.exe) |
-| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 98.79 MiB | [TopShelf-1.0.10-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-win-x64.zip) |
+| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 73.89 MiB | [TopShelf-Setup-1.0.11.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
+| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 73.68 MiB | [TopShelf-1.0.11-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
+| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 99.98 MiB | [TopShelf-1.0.11-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/SHA256SUMS.txt)
+校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt)
 
 ### 下载慢？使用加速镜像
 
@@ -81,10 +93,10 @@
 
 | 文件 | 推荐镜像 | 备用镜像 |
 | :--- | :--- | :--- |
-| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-Setup-1.0.10.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-Setup-1.0.10.exe) |
-| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-portable.exe) |
-| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-win-x64.zip) |
-| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/SHA256SUMS.txt) |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
+| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) |
 
 ### 应该选哪个？
 
@@ -169,15 +181,15 @@
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.0.10.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.0.11.exe -Algorithm SHA256
 ```
 
-将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
+将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
 
 ```text
-099DD9439E274A0BED38D72B8C4BD6A656DF1C8E75EA8B681FB46C62E4C52A1B  TopShelf-Setup-1.0.10.exe
-7359B4D0E95C9545BE526B14C0730B6EEC887FB92B02A6CC282F5B5D6FE2C9DB  TopShelf-1.0.10-portable.exe
-CEDBED697E39F1AB538B35878BF838BE2442EB971B04389004F4B810A36DFBEA  TopShelf-1.0.10-win-x64.zip
+605996FC4A45182E4667BDE0ECEFB6AEC4B72FA27F90EF28A1CA0D9D038A8E48  TopShelf-Setup-1.0.11.exe
+BB88688FD1BA2D9FC8AF6BBD138B2979748831E9BB2224B85BA227FD23C6DA3A  TopShelf-1.0.11-portable.exe
+36483D39C6D3E1DE0E8E256F40E9A45B393ED7BCCA1C476C6DA3725751D6D925  TopShelf-1.0.11-win-x64.zip
 ```
 
 ---
@@ -201,7 +213,7 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 
 ## 版本说明
 
-- 当前版本：**v1.0.10**
+- 当前版本：**v1.0.11**
 - 发布日期：**2026-12-12**
 - 发行说明：[docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
@@ -210,3 +222,4 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 ## 许可与第三方组件
 
 TopShelf 使用 [MIT License](LICENSE) 发布。随程序分发的第三方组件和素材继续遵循各自许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
