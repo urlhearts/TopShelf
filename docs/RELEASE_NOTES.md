@@ -1,49 +1,67 @@
-# TopShelf v1.0.0
+# TopShelf v1.0.10
 
-发布日期：2026-12-11
+发布日期：2026-12-12
 
-这是 TopShelf 的首个正式公开版本，也是本仓库的第一个 Release。
+这是 v1.0.0 之后的第十个迭代版本。文件架的结构和 F3 可见性契约保持不变，重点是首次安装体验、桌宠稳定性、键鼠互动可靠性，以及更小的安装包。
 
-## 发布内容
+## 自 v1.0.0 以来的主要改进
 
-- F3 呼出的 Fences 风格桌面文件架
-- 固定 TopShelf 智能文件夹
-- 任意文件拖入、拖出和排序
-- Windows 原生文件与应用图标
-- 中文、拼音和路径搜索
-- 文件动作栏、快速预览和快捷键
-- 深色/浅色主题与透明度设置
-- 默认启动的桌面宠物「多多」
-- Windows 10/11 x64 安装版、ZIP 版和单文件便携版
+### 文件架
 
-## 首次公开版本说明
+- **安装后默认是空架**：不再出现任何示例文件；第一格固定为 TopShelf 智能文件夹。
+- **使用频率从零开始**：首次安装后重新统计所有文件的 Windows 使用频率，不再把历史统计带进新安装；已有本地存档的用户继续沿用原记录。
+- **TopShelf 文件夹上限 10 个**：只显示 Windows 全局最常用的 10 个文件，正好两排；其余文件仍保留在根架和搜索库中。
+- **根架不限数量**：手动拖入的文件、文件夹、应用全部永久保留，5 列自动换行，超过 3 行在面板内滚动。
+- **文件位置交换**：支持在文件架内拖拽调整顺序，重启后保持。
+- **主题与透明度**：白色 / 黑色两套半透明主题，可在设置中调整透明度。
+- **原生图标与缩略图**：应用图标与资源管理器一致，图片和文档显示缩略图。
+- **图标缓存**：统一缓存在 `%APPDATA%\topshelf\icon-cache`，异步加载不阻塞界面。
 
-- 安装后的 TopShelf 初始为空，不预置示例文件。
-- Windows 使用频率统计从安装后开始累计；已有本地存档的用户会继续使用原记录。
-- 桌面宠物默认开启。
-- 本仓库只分发已构建程序和用户资料，不提供源码。
-- Windows 程序暂未进行 Authenticode 代码签名，SmartScreen 可能显示未知发布者。
+### F3 与窗口
+
+- **单一可见性状态机**：`F3` 只响应真实按键边沿，快速连按按次数切换，不丢键、不反转。
+- **失焦不自动关闭**：点击网页、滚动、输入、`Alt+Tab` 都不会把文件架收起。
+- **收起即彻底隐藏**：不留下透明窗口或鼠标拦截层。
+- **位置稳定**：拖动顶部短横后位置持久化，反复开关不跳动。
+
+### 桌面宠物「多多」
+
+- **文件架与桌宠生命周期彻底解耦**：`F3` 的显示 / 收起不会调用桌宠的 show / hide，也不会重建桌宠。
+- **安装后默认出现**：首次启动即可看到多多，位置和动画正常。
+- **修复安装版桌宠无法拖出**：安装版在右下角可以被正常拖动。
+- **键鼠互动改进**：鼠标左右键、键盘输入的触发更灵敏，音效与动作更及时。
+- **状态可打断**：睡觉、发呆、好奇等状态下，键鼠互动可以立即打断并响应。
+- **默认开启宠物声音与键盘音效**：更接近"陪伴"的默认体验。
+
+### 首次安装与设置
+
+- **全新 8 章新手引导**：认识多多、F3 呼出货架、拖文件进架、文件夹展开、右键环形菜单、动作互动、吸附与位置、键盘陪伴，全部带真实动画。
+- **安装版可选安装路径**。
+- **设置项精简**：移除了容易误解的"打开数据目录"和"暂停学习记录"。
+- **安装包更小**：安装版从 83.48 MB 降到 76.28 MB，便携版从 83.26 MB 降到 76.05 MB。
 
 ## 安装包
 
 | 文件 | 字节大小 | SHA-256 |
-| --- | ---: | --- |
-| TopShelf-Setup-1.0.0.exe | 83,480,743 | `2BA0974DA3F04334C4C87EB6529CCFD342B203B7016D889952AFE5CF181C8BF5` |
-| TopShelf-1.0.0-portable.exe | 83,256,528 | `8E220FFB4E4DD6D229B175088A426CC594FA4E8D285AB155B41A53AA331616B1` |
-| TopShelf-1.0.0-win-x64.zip | 113,303,258 | `BFED6FB133B284FA68BF9564056AD299B030FC4DEEA69AC8CDF42D23D6AC2147` |
+| :--- | ---: | :--- |
+| TopShelf-Setup-1.0.10.exe | 76,276,382 | `099DD9439E274A0BED38D72B8C4BD6A656DF1C8E75EA8B681FB46C62E4C52A1B` |
+| TopShelf-1.0.10-portable.exe | 76,052,126 | `7359B4D0E95C9545BE526B14C0730B6EEC887FB92B02A6CC282F5B5D6FE2C9DB` |
+| TopShelf-1.0.10-win-x64.zip | 103,584,794 | `CEDBED697E39F1AB538B35878BF838BE2442EB971B04389004F4B810A36DFBEA` |
 
 ## 下载镜像
 
 GitHub 直链在部分地区可能较慢，可使用第三方加速镜像（文件仍来自本 Release）：
 
-- 安装版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-Setup-1.0.0.exe)
-- 便携版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-portable.exe)
-- ZIP 解压版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/TopShelf-1.0.0-win-x64.zip)
-- SHA-256 校验文件：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.0/SHA256SUMS.txt)
+- 安装版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-Setup-1.0.10.exe)
+- 便携版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-portable.exe)
+- ZIP 解压版：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/TopShelf-1.0.10-win-x64.zip)
+- SHA-256 校验文件：[加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.10/SHA256SUMS.txt)
 
 镜像由第三方提供，可能限速或失效；下载后请用 SHA256SUMS.txt 校验 SHA-256。
+
 ## 已知说明
 
 - 单文件便携版每次启动需要自解压，启动速度慢于安装版和 ZIP 版。
 - 未签名的 EXE 可能触发 SmartScreen，这是 Windows 对未知发布者的常规提示。
+- 以管理员权限运行的前台程序（例如管理员模式的 Everything）可能无法把键鼠输入传递给普通权限运行的 TopShelf，这是 Windows UIPI 的限制；后续版本会评估 Raw Input 方案。
 - 如遇到问题，请附上 Windows 版本、TopShelf 版本和复现步骤提交 Issue。
