@@ -43,7 +43,7 @@
 ## 它是怎么工作的
 
 <p align="center">
-  <img src="./assets/readme/demo-shelf-1.0.11.gif" width="720"
+  <img src="./assets/readme/demo-shelf-v1.0.11.gif" width="720"
     alt="按 F3 呼出 TopShelf，把 Chrome、Excel 和文件夹拖进文件架，拖动两个图标交换位置，再按 F3 收起">
   <br>
   <sub>真实操作：按 <code>F3</code> 呼出 → 从桌面拖入文件 → 拖动交换位置 → 再按 <code>F3</code> 收起</sub>
