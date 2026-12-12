@@ -1,0 +1,228 @@
+<p align="center">
+  <img src="./assets/brand/icon.png" width="104" alt="TopShelf logo" />
+</p>
+
+<h1 align="center">TopShelf</h1>
+
+<p align="center">
+  <strong>Press <code>F3</code> once and your files and favorite apps line up instantly.</strong><br>
+  A translucent shelf that stays where you put it, plus a desktop cat named Duoduo who actually keeps you company.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.11-2ea44f" alt="Release v1.0.11"></a>
+  <img src="https://img.shields.io/badge/size-72.7%20MB-8957e5" alt="73.9 MB">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20TopShelf%20v1.0.11-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.11">
+  </a>
+  &nbsp;
+  <a href="./docs/USER-GUIDE.md">
+    <img src="https://img.shields.io/badge/%F0%9F%93%96%20User%20Guide%20(Chinese)-24292f?style=for-the-badge" height="44" alt="User Guide">
+  </a>
+</p>
+
+<p align="center">
+  <a href="./README.md">中文</a> &nbsp;|&nbsp; <b>English</b>
+</p>
+
+
+> **This repository only distributes built Windows binaries and documentation. Source code is not provided.**
+> Official downloads are available in [Releases](https://github.com/urlhearts/TopShelf/releases). Third-party mirrors are listed below; verify your download with `SHA256SUMS.txt` after downloading.
+
+---
+
+## TopShelf at a glance
+
+| ⚡ One press of `F3` | 🗂️ No capacity limit | 🐾 A cat that keeps you company | 🔍 No more digging through folders |
+| :--- | :--- | :--- | :--- |
+| The translucent shelf stays pinned to the top-right of your work area. Clicking a web page, typing, or `Alt+Tab` will not dismiss it - only another `F3` or the close button does. | A 5-column grid wraps automatically and scrolls inside the panel after 3 rows. The root shelf has no item limit: files, folders, `.exe`, archives and scripts all work. | Duoduo has its own animations, expressions, radial menu and keyboard/mouse reactions. Its lifecycle is completely independent of the shelf - `F3` never makes it disappear. | Search across Chinese, full pinyin, pinyin initials and path fragments, with up to 50 results. `Tab` / `Ctrl+K` opens the action bar, `Space` gives a quick preview. |
+
+---
+
+## How it works
+
+<p align="center">
+  <img src="./assets/readme/demo-shelf-v1.0.11.gif" width="720"
+    alt="Press F3 to open TopShelf, drag Chrome, Excel and a folder onto the shelf, drag two icons to swap them, then press F3 to close">
+  <br>
+  <sub>Real interaction: press <code>F3</code> to open → drag files in from the desktop → drag to swap positions → press <code>F3</code> again to close</sub>
+</p>
+
+Four steps are all it takes:
+
+| Step | What you do | What happens |
+| :---: | :--- | :--- |
+| **1 Open** | Press `F3` in any app | The shelf appears at the top-right corner of the screen and stays on top. It does not steal focus or interrupt your typing |
+| **2 Drop** | Drag files, folders, `.exe` files or archives from the desktop straight onto the panel | The whole panel highlights; release to add. Only the path is recorded - the original file is never moved or copied |
+| **3 Arrange** | The 5-column grid fills automatically and the 6th item wraps to a second row | Drag any two icons to swap them; the order is saved and restored the next time you open it |
+| **4 Close** | Press `F3` again, or click the `×` at the top-right | The panel hides completely and web pages, input fields and scrolling work normally again - no invisible click-blocking layer is left behind |
+
+> It is not a popup: clicking a web page, scrolling, typing or `Alt+Tab` will not dismiss the shelf. Only `F3`, the `×` button or "Collapse shelf" in the tray menu will.
+
+---
+
+## What makes TopShelf different
+
+| Capability | **TopShelf** | Traditional desktop organizers | Launchers / search tools |
+| :--- | :--- | :--- | :--- |
+| How it opens | One `F3` press; the panel stays open | Always on the desktop, or double-click | A hotkey opens a search box |
+| Focus behavior | **Stays visible**; only `F3` / close can dismiss it | Depends on the tool | Usually closes right after you pick something |
+| Capacity | **Unlimited root shelf**, 5-column wrap with scrolling | Manual grouping | Rarely shows files persistently |
+| Smart view | First cell is a fixed **Windows global top-10 most-used** folder | Requires manual grouping | Has history, but not on the desktop |
+| Search | Chinese / pinyin / paths, in the same panel as the shelf | Mostly filename matching | Very powerful, but usually a separate window |
+| Desktop pet | Built-in "Duoduo", decoupled from the shelf | None | None |
+| Data | **Fully local, no account** | Local or cloud, depending on the product | Most require an account or cloud sync |
+| Price | **Free** | Often paid | Often subscription-based |
+
+---
+
+## Download v1.0.11
+
+| Edition | Best for | Size | Download |
+| :--- | :--- | ---: | :--- |
+| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 73.89 MiB | [TopShelf-Setup-1.0.11.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
+| **Portable** | No installation, a single EXE; self-extracts on every launch | 73.68 MiB | [TopShelf-1.0.11-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
+| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 99.98 MiB | [TopShelf-1.0.11-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
+
+Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt)
+
+### Slow download? Use a mirror
+
+Mirrors only forward the Release files from this repository; content is identical to the official source. Mirror services may rate-limit, expire or be temporarily unavailable and **do not replace the official source**. Verify with `SHA256SUMS.txt` after downloading.
+
+| File | Recommended mirror | Backup mirror |
+| :--- | :--- | :--- |
+| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
+| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
+| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
+| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) |
+
+### Which one should I choose?
+
+- Most users should pick the **Installer**.
+- Choose **Portable** if you want to carry it on a USB drive or avoid writing install information.
+- Choose the **ZIP** edition for extract-and-run usage with faster startup than the single-file portable build.
+
+> Windows builds are currently not Authenticode-signed, so the first launch may show "Windows protected your PC" or "Unknown publisher". Verify the SHA-256 first, then choose "More info → Run anyway".
+
+---
+
+## Quick start
+
+1. Download and run the installer, or extract the ZIP and run `TopShelf.exe`.
+2. First launch: the desktop pet "Duoduo" appears and an 8-chapter onboarding guide opens.
+3. Press `F3` to show the shelf and press it again to hide it. You can also drag the shelf by the short handle at the top.
+4. Drag any file, folder, shortcut or app onto the shelf.
+5. Double-click the **TopShelf folder** in the first cell to see the 10 most-used files on Windows.
+
+---
+
+## Keyboard shortcuts
+
+| Action | Shortcut |
+| :--- | :--- |
+| Show / hide the shelf | `F3` |
+| Search | Click the search icon at the top of the shelf |
+| Select within the shelf | `↑` / `↓` |
+| Open the selected item | `Enter` |
+| Reveal in File Explorer | `Shift + Enter` |
+| Copy the selected file path | `Ctrl + Shift + C` |
+| Open the action bar | `Tab` / `Ctrl + K` |
+| Quick preview | `Space` |
+| Go back one level or close | `Esc` |
+
+The full guide is currently available in Chinese: **[User Guide](docs/USER-GUIDE.md)**.
+
+---
+
+## FAQ
+
+<details>
+<summary><b>The shelf is empty after installation. Is that normal?</b></summary>
+<br>
+Yes. TopShelf does not ship with sample files and does not import your whole desktop. Items you drag in manually are kept permanently. The TopShelf folder in the first cell gradually fills with your 10 most-used files as you use your PC.
+</details>
+
+<details>
+<summary><b>Where do the 10 files in the TopShelf folder come from?</b></summary>
+<br>
+They come from Windows' local usage records (program launch counts + recent documents) and cover all file types, not just applications. Counting starts from zero on a fresh install. Anything ranked 11th or lower does not enter the folder but can still be found on the shelf and in search.
+</details>
+
+<details>
+<summary><b>Does dragging a file onto the shelf move it?</b></summary>
+<br>
+No. TopShelf only stores a path reference. It never moves, copies or renames the source file. Removing an entry from the shelf only removes the reference.
+</details>
+
+<details>
+<summary><b>Why doesn't the shelf close when I click a web page after pressing F3?</b></summary>
+<br>
+This is intentional. The shelf is a persistent tool, not a popup. It only hides when you press <code>F3</code> again, click the close button, or explicitly collapse it from the tray. That way you can browse a page and drag files onto the shelf at the same time.
+</details>
+
+<details>
+<summary><b>Where is my data stored? Will uninstalling delete it?</b></summary>
+<br>
+Settings, shelf items and the icon cache live in <code>%APPDATA%\topshelf</code>. The uninstaller does not delete this data by default; remove that folder manually if you want a full cleanup.
+</details>
+
+<details>
+<summary><b>Are multiple monitors and high DPI supported?</b></summary>
+<br>
+Yes. The shelf remembers the monitor and position it was on and stays sharp at 100% / 125% / 150% / 200% scaling.
+</details>
+
+---
+
+## SHA-256 verification
+
+Run this in PowerShell:
+
+```powershell
+Get-FileHash .\TopShelf-Setup-1.0.11.exe -Algorithm SHA256
+```
+
+Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
+
+```text
+605996FC4A45182E4667BDE0ECEFB6AEC4B72FA27F90EF28A1CA0D9D038A8E48  TopShelf-Setup-1.0.11.exe
+BB88688FD1BA2D9FC8AF6BBD138B2979748831E9BB2224B85BA227FD23C6DA3A  TopShelf-1.0.11-portable.exe
+36483D39C6D3E1DE0E8E256F40E9A45B393ED7BCCA1C476C6DA3725751D6D925  TopShelf-1.0.11-win-x64.zip
+```
+
+---
+
+## System requirements
+
+- Windows 10 or Windows 11, 64-bit
+- 4 GB RAM or more recommended
+- About 400 MB of free disk space
+- Windows 7 / 8, 32-bit Windows, macOS and Linux are not supported
+
+---
+
+## Privacy
+
+TopShelf does not require an account. File indexing, search, icon caching and usage-frequency statistics all happen locally. File contents, file lists and usage records are never uploaded to the developer's servers.
+
+See the **[privacy notice](docs/PRIVACY.md)** for details (Chinese).
+
+---
+
+## Release information
+
+- Current version: **v1.0.11**
+- Release date: **2026-12-12**
+- Release notes: [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
+
+---
+
+## License and third-party components
+
+TopShelf is released under the [MIT License](LICENSE). Third-party components and assets distributed with the program remain under their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
