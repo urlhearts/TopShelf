@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.13-2ea44f" alt="Release v1.0.13"></a>
-  <img src="https://img.shields.io/badge/size-76.5%20MB-8957e5" alt="76.5 MB">
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.1-2ea44f" alt="Release v1.1.1"></a>
+  <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.5 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20TopShelf%20v1.0.13-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.13">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20TopShelf%20v1.1.1-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.1">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -48,7 +48,7 @@
 ## How it works
 
 <p align="center">
-  <img src="./assets/readme/demo-shelf.gif" width="720"
+  <img src="./assets/readme/demo-shelf-v1.0.11.gif" width="720"
     alt="Press F3 to open TopShelf, drag Chrome, Excel and a folder onto the shelf, drag two icons to swap them, then press F3 to close">
   <br>
   <sub>Real interaction: press <code>F3</code> to open → drag files in from the desktop → drag to swap positions → press <code>F3</code> again to close</sub>
@@ -76,21 +76,34 @@ Four steps are all it takes:
 | Capacity | **Unlimited root shelf**, 5-column wrap with scrolling | Manual grouping | Rarely shows files persistently |
 | Smart view | First cell is a fixed **Windows global top-10 most-used** folder | Requires manual grouping | Has history, but not on the desktop |
 | Search | Chinese / pinyin / paths, in the same panel as the shelf | Mostly filename matching | Very powerful, but usually a separate window |
+| Cross-PC transfer | **Drag onto a device card on the same Wi-Fi, peer to peer** | Usually needs a cloud drive or shared folder | Usually requires a cloud sign-in |
 | Desktop pet | Built-in "Duoduo", decoupled from the shelf | None | None |
 | Data | **Fully local, no account** | Local or cloud, depending on the product | Most require an account or cloud sync |
 | Price | **Free** | Often paid | Often subscription-based |
 
 ---
 
-## Download v1.0.13
+## Same Wi-Fi, drag it across (new in 1.1.1)
+
+Install TopShelf on two Windows PCs on the same Wi-Fi / LAN, click the **LAN transfer** button to the right of the shelf search button, and a standalone window opens; the other device appears in the nearby devices list. Drag files or folders onto a device card or the drop area to send a **copy**.
+
+- **Off by default**: nothing listens, broadcasts or goes online until you enable it.
+- **Pairing required**: enter the same 6-digit code on both PCs the first time; unpaired devices cannot send.
+- **Source stays put**: the sender only reads the source; the receiver only writes a new copy in its receive folder. Name clashes get a `(2)` suffix, never overwritten.
+- **Never auto-runs**: received files are not opened, executed or extracted automatically.
+- **Fully local**: private IPv4 LAN only, peer to peer, no developer server and no account.
+
+---
+
+## Download v1.1.1
 
 | Edition | Best for | Size | Download |
 | :--- | :--- | ---: | :--- |
-| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 76.51 MiB | [TopShelf-Setup-1.0.13.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) |
-| **Portable** | No installation, a single EXE; self-extracts on every launch | 76.29 MiB | [TopShelf-1.0.13-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) |
-| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 102.87 MiB | [TopShelf-1.0.13-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) |
+| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 76.60 MiB | [TopShelf-Setup-1.1.1.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
+| **Portable** | No installation, a single EXE; self-extracts on every launch | 76.39 MiB | [TopShelf-1.1.1-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
+| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 102.99 MiB | [TopShelf-1.1.1-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
 
-Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt)
+Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt)
 
 ### Slow download? Use a mirror
 
@@ -98,10 +111,10 @@ Mirrors only forward the Release files from this repository; content is identica
 
 | File | Recommended mirror | Backup mirror |
 | :--- | :--- | :--- |
-| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) |
-| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) |
-| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) |
-| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) |
+| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
+| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
+| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
+| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) |
 
 ### Which one should I choose?
 
@@ -120,6 +133,21 @@ Mirrors only forward the Release files from this repository; content is identica
 3. Press `F3` to show the shelf and press it again to hide it. You can also drag the shelf by the short handle at the top. To change the key, open the shelf menu → Settings → click the "呼出文件架" (shelf hotkey) row and press the new combination (function keys such as `F8` work alone; letters and digits need `Ctrl` / `Alt` / `Win`).
 4. Drag any file, folder, shortcut or app onto the shelf.
 5. Double-click the **TopShelf folder** in the first cell to see the 10 most-used files on Windows.
+6. To send files to another PC on the same Wi-Fi, enable **LAN transfer** in Settings, pair the devices, then drag files onto the other device card.
+
+---
+
+## macOS build (preview)
+
+The macOS build shares the same code and interface as Windows:
+
+1. Download `TopShelf-<version>-mac-arm64.dmg` (Apple silicon) or `TopShelf-<version>-mac-x64.dmg` (Intel) from [Releases](https://github.com/urlhearts/TopShelf/releases).
+2. Builds are currently **unsigned and not notarized**. If macOS says the developer cannot be verified, open **System Settings → Privacy & Security** and click **Open Anyway**, or right-click the app → **Open**.
+3. TopShelf lives in the menu bar and hides the Dock icon by default; enable **Show Dock icon** from the menu if you prefer both.
+4. The default shortcut is `⌥ Space`. Change it in the shelf → Settings → "Show shelf".
+5. The desktop pet is enabled on first launch. Auto-update is not wired up for macOS yet, so check Releases for new versions.
+
+> To let the pet react to global keyboard and mouse input, allow TopShelf in **System Settings → Privacy & Security → Accessibility**. Without it the pet still drags and responds to clicks inside its own window.
 
 ---
 
@@ -156,6 +184,12 @@ They come from Windows' local usage records (program launch counts + recent docu
 </details>
 
 <details>
+<summary><b>Does LAN transfer move my source files, or need the internet?</b></summary>
+<br>
+No. The sender only reads the source; the receiver writes a new copy and adds a numeric suffix instead of overwriting. Transfers stay on your private Wi-Fi / LAN, peer to peer, with no developer server and no account. The feature is off by default and stops listening and broadcasting when disabled.
+</details>
+
+<details>
 <summary><b>Does dragging a file onto the shelf move it?</b></summary>
 <br>
 No. TopShelf only stores a path reference. It never moves, copies or renames the source file. Removing an entry from the shelf only removes the reference.
@@ -186,25 +220,25 @@ Yes. The shelf remembers the monitor and position it was on and stays sharp at 1
 Run this in PowerShell:
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.0.13.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.1.1.exe -Algorithm SHA256
 ```
 
-Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
+Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
 
 ```text
-60fabcab4ab90f8c6e686361283baf80b73500375375626fc670b67b1bdeb181  TopShelf-Setup-1.0.13.exe
-ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.13-portable.exe
-9bb9bf38a6b15b5f2d6ae90689b995725e5670e546e21748805472e82d8dfd31  TopShelf-1.0.13-win-x64.zip
+DC9FCB2973ED4FD2AB04B6DB3CED94FED66A6F41DA17FF98C4F2FB52BEEC4A6C  TopShelf-Setup-1.1.1.exe
+737CDA022476DF67F3145097A9B58472980FEC2BACAC0FB8969BE213487BA4C4  TopShelf-1.1.1-portable.exe
+1D19FE93A9B911931D3DB230AA33870F26ED1B6C83E5F3225D8643935A6F583D  TopShelf-1.1.1-win-x64.zip
 ```
 
 ---
 
 ## System requirements
 
-- Windows 10 or Windows 11, 64-bit
+- Windows 10 or Windows 11, 64-bit, or macOS 13+ (Apple silicon or Intel)
 - 4 GB RAM or more recommended
 - About 400 MB of free disk space
-- Windows 7 / 8, 32-bit Windows, macOS and Linux are not supported
+- Windows 7 / 8, 32-bit Windows and Linux are not supported
 
 ---
 
@@ -218,7 +252,7 @@ See the **[privacy notice](docs/PRIVACY.md)** for details (Chinese).
 
 ## Release information
 
-- Current version: **v1.0.13**
+- Current version: **v1.1.1**
 - Release date: **2026-12-14**
 - Release notes: [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
