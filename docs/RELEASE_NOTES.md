@@ -34,6 +34,14 @@
 
 SHA-256 见 Release 附件中的 `SHA256SUMS.txt`。
 
+### macOS 版（同一版本号，M0 首个可安装版本）
+
+- **菜单栏应用**：默认不显示 Dock 图标，菜单里可打开「显示 Dock 图标」，选择会被记住。
+- **默认快捷键 `⌥ Space`**：可在设置里改成别的组合。
+- **中英文界面同步**：跟随系统语言，可在设置中切换。
+- **构建**：GitHub Actions 在 macOS runner 上分别产出 Apple Silicon（arm64）与 Intel（x64）的 DMG + ZIP，并逐个校验 Mach-O 架构、Koffi / uiohook 原生模块、`Info.plist`、`app.asar`、DMG 与 ZIP 完整性。
+- **签名**：无 Apple Developer 账号，产物未签名、未公证，首次打开需按 README 的 Gatekeeper 步骤手动放行。
+- **不在本次范围**：Mac App Store、自动更新、macOS 使用频率统计（智能文件夹暂不自动填充）。这些留待后续版本。
 ## v1.0.12 — 2026-12-14
 
 本版本重点补齐面向海外用户与长期维护所需的基础设施，同时保持文件架、桌宠与 F3 可见性契约不变。

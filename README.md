@@ -5,7 +5,7 @@
 <h1 align="center">TopShelf</h1>
 
 <p align="center">
-  <strong>按一下 <code>F3</code>（可自定义），桌面上的文件和常用应用立刻排好队。</strong><br>
+  <strong>按一下 <code>F3</code>（Windows）或 <code>⌥ Space</code>（macOS），桌面上的文件和常用应用立刻排好队。</strong><br>
   一个不会乱跑的半透明文件架，和一只真的会陪着你的桌面猫猫「多多」。
 </p>
 
@@ -30,7 +30,7 @@
 </p>
 
 
-> **本仓库只发布已构建的 Windows 程序与使用资料，不提供源码；软件为免费使用（Freeware），不是开源项目。**
+> **本仓库只发布已构建的 Windows / macOS 程序与使用资料，不提供源码；软件为免费使用（Freeware），不是开源项目。**
 > 隐私说明见 [docs/PRIVACY.md](docs/PRIVACY.md)：文件内容、文件列表和 Windows 使用记录都只在本机读取，不会上传。
 > 官方下载在本仓库的 [Releases](https://github.com/urlhearts/TopShelf/releases) 提供；下方另列第三方加速镜像，下载后请用 `SHA256SUMS.txt` 校验。
 
@@ -112,9 +112,40 @@
 
 ---
 
+## macOS 下载（v1.0.13）
+
+macOS 版与 Windows 版共用同一套界面与交互，默认以**菜单栏应用**方式运行（默认不显示 Dock 图标，可在菜单里打开「显示 Dock 图标」），默认快捷键是 `⌥ Space`。
+
+| 机型 | 包类型 | 大小 | 下载 |
+| :--- | :--- | ---: | :--- |
+| **Apple Silicon**（M1 及以上） | DMG 安装包 | 100.19 MiB | [TopShelf-1.0.13-mac-arm64.dmg](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-arm64.dmg) |
+| **Apple Silicon**（M1 及以上） | ZIP 免安装 | 96.74 MiB | [TopShelf-1.0.13-mac-arm64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-arm64.zip) |
+| **Intel**（x86_64） | DMG 安装包 | 104.59 MiB | [TopShelf-1.0.13-mac-x64.dmg](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-x64.dmg) |
+| **Intel**（x86_64） | ZIP 免安装 | 101.17 MiB | [TopShelf-1.0.13-mac-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-x64.zip) |
+
+校验文件：[SHA256SUMS-mac-arm64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-arm64.txt) · [SHA256SUMS-mac-x64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-x64.txt)
+
+### 首次打开（未签名、未公证）
+
+macOS 版目前没有 Apple Developer 签名和公证，首次打开会被 Gatekeeper 拦截，这是预期行为：
+
+1. 打开 DMG，把 `TopShelf.app` 拖进「应用程序」。
+2. 在「应用程序」里**右键点击 TopShelf → 打开**，在弹窗里再点一次「打开」。
+3. 如果仍被拦截：打开「系统设置 → 隐私与安全性」，在页面底部找到 TopShelf，点「仍要打开」。
+4. 之后正常双击即可。用 ZIP 版时，也可以在终端执行一次 `xattr -dr com.apple.quarantine /Applications/TopShelf.app` 解除隔离标记（仅在你信任下载来源时使用）。
+
+> 全局快捷键 `⌥ Space` 与键鼠互动需要授权：首次使用时会弹窗，或在「系统设置 → 隐私与安全性 → 辅助功能 / 输入监控」中勾选 TopShelf。
+
+macOS 版当前限制：
+
+- 暂未接入自动更新，新版本需手动从 [Releases](https://github.com/urlhearts/TopShelf/releases) 下载；
+- 不读取 Windows 使用记录（该数据源只存在于 Windows），智能文件夹暂时不会自动填充；
+- 暂未上架 Mac App Store。
+
+---
 ## 快速开始
 
-1. 下载并运行安装版，或解压 ZIP 后运行 `TopShelf.exe`。
+1. Windows：下载并运行安装版，或解压 ZIP 后运行 `TopShelf.exe`；macOS：下载对应架构的 DMG（或解压 ZIP），把 `TopShelf.app` 拖进「应用程序」，首次打开按上方 Gatekeeper 说明操作。
 2. 首次启动：桌面宠物「多多」出现，并打开 8 章新手引导。
 3. 按 `F3` 显示文件架，再按一次收起；也可以用顶部短横拖动它的位置。想换键？打开文件架菜单 →「设置」→ 点击「呼出文件架」一行，直接按下新组合（功能键如 `F8` 可单按，字母或数字需搭配 `Ctrl` / `Alt` / `Win`）。
 4. 把任意文件、文件夹、快捷方式或应用拖进文件架；也可以按 `Ctrl + V` 把剪贴板里的图片直接存进文件架。
@@ -126,7 +157,7 @@
 
 | 操作 | 快捷键 |
 | :--- | :--- |
-| 显示 / 收起文件架 | `F3`（默认，可在设置中修改） |
+| 显示 / 收起文件架 | Windows：`F3`；macOS：`⌥ Space`（均可在设置中修改） |
 | 搜索 | 点击文件架顶部的搜索图标 |
 | 粘贴剪贴板图片 | `Ctrl + V` |
 | 文件架内选择 | `↑` / `↓` |
@@ -172,7 +203,7 @@
 <details>
 <summary><b>数据存在哪里？卸载会删除吗？</b></summary>
 <br>
-设置、文件架条目和图标缓存保存在 <code>%APPDATA%\topshelf</code>。卸载程序默认不会删除这份数据；需要彻底清理时手动删除该目录即可。
+设置、文件架条目和图标缓存保存在 <code>%APPDATA%\topshelf</code>（macOS 上是 <code>~/Library/Application Support/TopShelf</code>）。卸载程序默认不会删除这份数据；需要彻底清理时手动删除该目录即可。
 </details>
 
 <details>
@@ -183,6 +214,19 @@
 
 ---
 
+<details>
+<summary><b>macOS 提示「无法打开，因为无法验证开发者」怎么办？</b></summary>
+<br>
+这是未签名版本的正常提示。到「应用程序」里右键点 TopShelf → 打开 → 再点一次「打开」；或者到「系统设置 → 隐私与安全性」，在底部点 TopShelf 旁边的「仍要打开」。只需要做一次。
+</details>
+
+<details>
+<summary><b>macOS 版为什么没有 Dock 图标？</b></summary>
+<br>
+默认按菜单栏应用运行，图标在屏幕右上角菜单栏。想恢复 Dock 图标，点菜单栏图标 →「显示 Dock 图标」即可，设置会被记住。
+</details>
+
+---
 ## SHA-256 校验
 
 在 PowerShell 中执行：
@@ -199,14 +243,23 @@ ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.1
 9bb9bf38a6b15b5f2d6ae90689b995725e5670e546e21748805472e82d8dfd31  TopShelf-1.0.13-win-x64.zip
 ```
 
----
+macOS 版校验（在终端执行 `shasum -a 256 TopShelf-1.0.13-mac-*.dmg`）；完整校验文件见 [SHA256SUMS-mac-arm64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-arm64.txt) 和 [SHA256SUMS-mac-x64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-x64.txt)。
 
+```text
+79445ed7470a044132ba598a76533f0f7bd9c5b862d2599e4f7d82b2b690e6db  TopShelf-1.0.13-mac-arm64.dmg
+8d780581cdf289ed3b9bd5da64368dda01e6a25e3a9992490633ba6f547bb911  TopShelf-1.0.13-mac-arm64.zip
+7a9c3f66d75a1d8f1acf8b8618526b17b23fdb7f46ed8c92d4b3995a48e5f5c3  TopShelf-1.0.13-mac-x64.dmg
+c6837d10f16e92f93243c2ce5c48bec32018c7bbf02866d81fb7ee41a0b132cf  TopShelf-1.0.13-mac-x64.zip
+```
+
+---
 ## 系统要求
 
 - Windows 10 或 Windows 11，64 位
 - 建议 4 GB 以上内存
 - 约 400 MB 可用磁盘空间
-- 不支持 Windows 7 / 8、32 位 Windows、macOS 和 Linux
+- 不支持 Windows 7 / 8、32 位 Windows 和 Linux
+- macOS 11 及以上：Apple Silicon（M1 及以上）或 Intel x86_64，各提供 DMG 与 ZIP 两种包
 
 ---
 
