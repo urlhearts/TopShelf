@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.13-2ea44f" alt="Release v1.0.13"></a>
-  <img src="https://img.shields.io/badge/size-76.5%20MB-8957e5" alt="76.5 MB">
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.1-2ea44f" alt="Release v1.1.1"></a>
+  <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.5 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.0.13-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.13">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.1.1-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.1">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -47,7 +47,7 @@
 ## 它是怎么工作的
 
 <p align="center">
-  <img src="./assets/readme/demo-shelf.gif" width="720"
+  <img src="./assets/readme/demo-shelf-v1.0.11.gif" width="720"
     alt="按 F3 呼出 TopShelf，把 Chrome、Excel 和文件夹拖进文件架，拖动两个图标交换位置，再按 F3 收起">
   <br>
   <sub>真实操作：按 <code>F3</code> 呼出 → 从桌面拖入文件 → 拖动交换位置 → 再按 <code>F3</code> 收起</sub>
@@ -75,21 +75,34 @@
 | 容量 | **根架不限数量**，5 列自动换行，超出滚动 | 分组内手动整理 | 不常驻展示文件 |
 | 智能视图 | 第一格固定 **Windows 全局高频 Top 10** | 需要手动分组 | 有历史记录，但不常驻桌面 |
 | 搜索 | 中文 / 拼音 / 路径，与文件架同一面板 | 多为文件名匹配 | 很强，但通常是独立窗口 |
+| 跨电脑传文件 | **同一 Wi-Fi 拖到设备卡片，点对点互传** | 通常依赖云盘或共享文件夹 | 通常需要登录云服务 |
 | 桌面宠物 | 内置「多多」，与文件架解耦 | 无 | 无 |
 | 数据 | **纯本地、无账号** | 本地或云端，依产品 | 多数需要账号或云同步 |
 | 价格 | **免费** | 多为付费 | 多为订阅制 |
 
 ---
 
-## 下载 v1.0.13
+## 同一 Wi-Fi，拖一下就过去（1.1.1 新增）
+
+两台都装了 TopShelf 的 Windows 电脑连在同一个 Wi-Fi / 局域网时，点文件架搜索按钮右侧的**局域网互传**按钮，会打开一个独立窗口；对方设备会出现在窗口的附近设备列表里。把文件、文件夹拖到设备卡片或窗口中间，就会把**副本**发过去。
+
+- **默认关闭**：不打开就不会监听端口、不会广播、不会联网。
+- **必须配对**：首次发送在两台电脑上输入同一个 6 位配对码；未配对设备不能发送。
+- **源文件不动**：发送端只读源文件；接收端只写接收目录里的新副本，同名文件自动加 `(2)` 后缀，绝不覆盖。
+- **收到不执行**：收到的文件不会自动打开、运行或解压。
+- **纯本地**：只走私有 IPv4 局域网，不经过开发者服务器，不需要账号。
+
+---
+
+## 下载 v1.1.1
 
 | 版本 | 适合场景 | 大小 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.51 MiB | [TopShelf-Setup-1.0.13.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) |
-| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.29 MiB | [TopShelf-1.0.13-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) |
-| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.87 MiB | [TopShelf-1.0.13-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) |
+| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.60 MiB | [TopShelf-Setup-1.1.1.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
+| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.39 MiB | [TopShelf-1.1.1-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
+| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.99 MiB | [TopShelf-1.1.1-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt)
+校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt)
 
 ### 下载慢？使用加速镜像
 
@@ -97,10 +110,10 @@
 
 | 文件 | 推荐镜像 | 备用镜像 |
 | :--- | :--- | :--- |
-| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) |
-| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) |
-| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) |
-| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
+| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) |
 
 ### 应该选哪个？
 
@@ -119,6 +132,21 @@
 3. 按 `F3` 显示文件架，再按一次收起；也可以用顶部短横拖动它的位置。想换键？打开文件架菜单 →「设置」→ 点击「呼出文件架」一行，直接按下新组合（功能键如 `F8` 可单按，字母或数字需搭配 `Ctrl` / `Alt` / `Win`）。
 4. 把任意文件、文件夹、快捷方式或应用拖进文件架；也可以按 `Ctrl + V` 把剪贴板里的图片直接存进文件架。
 5. 双击第一格的 **TopShelf 文件夹**，查看 Windows 使用频率最高的 10 个文件。
+6. 想给同一 Wi-Fi 下的另一台电脑发文件？在设置里打开「局域网互传」，配对后把文件拖到对方设备卡片即可。
+
+---
+
+## macOS 版（预览）
+
+macOS 版与 Windows 版共享同一套代码和界面，按下面的方式安装：
+
+1. 在 [Releases](https://github.com/urlhearts/TopShelf/releases) 下载 `TopShelf-<版本>-mac-arm64.dmg`（Apple 芯片）或 `TopShelf-<版本>-mac-x64.dmg`（Intel 芯片）。
+2. 当前构建**未签名、未公证**。首次打开若提示“无法验证开发者”，请到 **系统设置 → 隐私与安全性** 底部点 **仍要打开**，或右键 App → **打开**。
+3. 启动后程序常驻菜单栏，默认不显示 Dock 图标；可在菜单栏菜单里勾选 **显示 Dock 图标**。
+4. 默认呼出快捷键为 `⌥ Space`；可在文件架 → 设置 →「呼出文件架」中改成其他组合。
+5. 首次启动桌面宠物「多多」默认出现；macOS 版暂未接入自动更新，请定期回 Releases 查看新版本。
+
+> 想让桌宠响应键盘和鼠标，需要在 **系统设置 → 隐私与安全性 → 辅助功能** 中允许 TopShelf；未授权时宠物仍可拖动、点击，但没有全局键鼠互动。
 
 ---
 
@@ -126,7 +154,7 @@
 
 | 操作 | 快捷键 |
 | :--- | :--- |
-| 显示 / 收起文件架 | `F3`（默认，可在设置中修改） |
+| 显示 / 收起文件架 | `F3`（Windows 默认）/ `⌥ Space`（macOS 默认），可在设置中修改 |
 | 搜索 | 点击文件架顶部的搜索图标 |
 | 粘贴剪贴板图片 | `Ctrl + V` |
 | 文件架内选择 | `↑` / `↓` |
@@ -155,6 +183,12 @@
 <summary><b>TopShelf 文件夹里的 10 个文件是怎么来的？</b></summary>
 <br>
 它们来自 Windows 本地的使用频率记录（程序启动次数 + 最近文档），覆盖所有文件类型，不只是应用。首次安装从零开始统计；第 11 名及以后不会进入这个文件夹，但仍然可以在文件架和搜索里找到。
+</details>
+
+<details>
+<summary><b>局域网互传会把源文件移走吗？需要联网吗？</b></summary>
+<br>
+不会。发送端只读取源文件，接收端写入的是一份新副本；同名文件自动加序号，不覆盖。互传只在同一私有 Wi-Fi / 局域网内点对点进行，不经过开发者服务器，也不需要账号。功能默认关闭，关闭时不监听端口、不广播。
 </details>
 
 <details>
@@ -188,15 +222,15 @@
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.0.13.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.1.1.exe -Algorithm SHA256
 ```
 
-将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
+将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
 
 ```text
-60fabcab4ab90f8c6e686361283baf80b73500375375626fc670b67b1bdeb181  TopShelf-Setup-1.0.13.exe
-ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.13-portable.exe
-9bb9bf38a6b15b5f2d6ae90689b995725e5670e546e21748805472e82d8dfd31  TopShelf-1.0.13-win-x64.zip
+DC9FCB2973ED4FD2AB04B6DB3CED94FED66A6F41DA17FF98C4F2FB52BEEC4A6C  TopShelf-Setup-1.1.1.exe
+737CDA022476DF67F3145097A9B58472980FEC2BACAC0FB8969BE213487BA4C4  TopShelf-1.1.1-portable.exe
+1D19FE93A9B911931D3DB230AA33870F26ED1B6C83E5F3225D8643935A6F583D  TopShelf-1.1.1-win-x64.zip
 ```
 
 ---
@@ -204,9 +238,10 @@ ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.1
 ## 系统要求
 
 - Windows 10 或 Windows 11，64 位
+- macOS 13 及以上（Apple 芯片或 Intel）
 - 建议 4 GB 以上内存
 - 约 400 MB 可用磁盘空间
-- 不支持 Windows 7 / 8、32 位 Windows、macOS 和 Linux
+- 不支持 Windows 7 / 8、32 位 Windows 和 Linux
 
 ---
 
@@ -220,7 +255,7 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 
 ## 版本说明
 
-- 当前版本：**v1.0.13**
+- 当前版本：**v1.1.1**
 - 发布日期：**2026-12-14**
 - 发行说明：[docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
