@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.11-2ea44f" alt="Release v1.0.11"></a>
   <img src="https://img.shields.io/badge/size-72.7%20MB-8957e5" alt="73.9 MB">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
@@ -31,14 +31,15 @@
 </p>
 
 
-> **This repository only distributes built Windows binaries and documentation. Source code is not provided.**
+> **This repository only distributes built Windows binaries and documentation. Source code is not provided; TopShelf is freeware, not open source.**
+> See [docs/PRIVACY.md](docs/PRIVACY.md): file contents, file lists and Windows usage records are read locally and never uploaded.
 > Official downloads are available in [Releases](https://github.com/urlhearts/TopShelf/releases). Third-party mirrors are listed below; verify your download with `SHA256SUMS.txt` after downloading.
 
 ---
 
 ## TopShelf at a glance
 
-| ⚡ One press of `F3` | 🗂️ No capacity limit | 🐾 A cat that keeps you company | 🔍 No more digging through folders |
+| ⚡ One press of `F3` (customizable) | 🗂️ No capacity limit | 🐾 A cat that keeps you company | 🔍 No more digging through folders |
 | :--- | :--- | :--- | :--- |
 | The translucent shelf stays pinned to the top-right of your work area. Clicking a web page, typing, or `Alt+Tab` will not dismiss it - only another `F3` or the close button does. | A 5-column grid wraps automatically and scrolls inside the panel after 3 rows. The root shelf has no item limit: files, folders, `.exe`, archives and scripts all work. | Duoduo has its own animations, expressions, radial menu and keyboard/mouse reactions. Its lifecycle is completely independent of the shelf - `F3` never makes it disappear. | Search across Chinese, full pinyin, pinyin initials and path fragments, with up to 50 results. `Tab` / `Ctrl+K` opens the action bar, `Space` gives a quick preview. |
 
@@ -81,15 +82,15 @@ Four steps are all it takes:
 
 ---
 
-## Download v1.0.11
+## Download v1.0.12
 
 | Edition | Best for | Size | Download |
 | :--- | :--- | ---: | :--- |
-| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 73.89 MiB | [TopShelf-Setup-1.0.11.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
-| **Portable** | No installation, a single EXE; self-extracts on every launch | 73.68 MiB | [TopShelf-1.0.11-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
-| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 99.98 MiB | [TopShelf-1.0.11-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
+| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 76.51 MiB | [TopShelf-Setup-1.0.12.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) |
+| **Portable** | No installation, a single EXE; self-extracts on every launch | 76.29 MiB | [TopShelf-1.0.12-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) |
+| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 102.87 MiB | [TopShelf-1.0.12-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) |
 
-Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt)
+Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt)
 
 ### Slow download? Use a mirror
 
@@ -97,10 +98,10 @@ Mirrors only forward the Release files from this repository; content is identica
 
 | File | Recommended mirror | Backup mirror |
 | :--- | :--- | :--- |
-| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
-| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
-| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
-| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) |
+| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) |
+| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) |
+| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) |
+| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) |
 
 ### Which one should I choose?
 
@@ -116,7 +117,7 @@ Mirrors only forward the Release files from this repository; content is identica
 
 1. Download and run the installer, or extract the ZIP and run `TopShelf.exe`.
 2. First launch: the desktop pet "Duoduo" appears and an 8-chapter onboarding guide opens.
-3. Press `F3` to show the shelf and press it again to hide it. You can also drag the shelf by the short handle at the top.
+3. Press `F3` to show the shelf and press it again to hide it. You can also drag the shelf by the short handle at the top. To change the key, open the shelf menu → Settings → click the "呼出文件架" (shelf hotkey) row and press the new combination (function keys such as `F8` work alone; letters and digits need `Ctrl` / `Alt` / `Win`).
 4. Drag any file, folder, shortcut or app onto the shelf.
 5. Double-click the **TopShelf folder** in the first cell to see the 10 most-used files on Windows.
 
@@ -126,7 +127,7 @@ Mirrors only forward the Release files from this repository; content is identica
 
 | Action | Shortcut |
 | :--- | :--- |
-| Show / hide the shelf | `F3` |
+| Show / hide the shelf | `F3` (default; change it in Settings) |
 | Search | Click the search icon at the top of the shelf |
 | Select within the shelf | `↑` / `↓` |
 | Open the selected item | `Enter` |
@@ -185,15 +186,15 @@ Yes. The shelf remembers the monitor and position it was on and stays sharp at 1
 Run this in PowerShell:
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.0.11.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.0.12.exe -Algorithm SHA256
 ```
 
-Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
+Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
 
 ```text
-605996FC4A45182E4667BDE0ECEFB6AEC4B72FA27F90EF28A1CA0D9D038A8E48  TopShelf-Setup-1.0.11.exe
-BB88688FD1BA2D9FC8AF6BBD138B2979748831E9BB2224B85BA227FD23C6DA3A  TopShelf-1.0.11-portable.exe
-36483D39C6D3E1DE0E8E256F40E9A45B393ED7BCCA1C476C6DA3725751D6D925  TopShelf-1.0.11-win-x64.zip
+A160BD18EF10C9C1A440EC743D446601E13C5A74139E9C06D4A919E199027FE7  TopShelf-Setup-1.0.12.exe
+8DFE996C38F02CFE4DB39B9AC6EA551115FA7889EDD9E8DE2F93649ADC2908A4  TopShelf-1.0.12-portable.exe
+D9F641D679635E406CCB6297195FFDACD0BF6472A3E18A3A7A8104372E0DFD34  TopShelf-1.0.12-win-x64.zip
 ```
 
 ---
@@ -217,12 +218,12 @@ See the **[privacy notice](docs/PRIVACY.md)** for details (Chinese).
 
 ## Release information
 
-- Current version: **v1.0.11**
-- Release date: **2026-12-12**
+- Current version: **v1.0.12**
+- Release date: **2026-12-14**
 - Release notes: [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
 ---
 
 ## License and third-party components
 
-TopShelf is released under the [MIT License](LICENSE). Third-party components and assets distributed with the program remain under their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+TopShelf is freeware: free for personal and commercial use, but resale, repackaging and redistribution of modified builds are not permitted. See [LICENSE](LICENSE) for the full terms. Third-party components and assets distributed with the program remain under their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
