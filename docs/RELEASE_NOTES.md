@@ -1,5 +1,39 @@
 # TopShelf 发行说明
 
+## v1.0.13 — 2026-12-14
+
+本版本只做一件事：修复自动更新在部分网络（尤其国内直连）下持续失败的问题。
+
+### 修复
+
+- **自动更新检查失败**：electron-updater 的 GitHub provider 会先请求 `https://github.com/urlhearts/TopShelf/releases.atom` 解析最新版本。实测该端点在国内直连会被重置（约 20 秒后 `ERR_CONNECTION_RESET`），导致每次检查都失败。现已切换为 generic provider，直接读取 `https://github.com/urlhearts/TopShelf/releases/latest/download/latest.yml`，不再访问 `releases.atom`。
+- 新增单元测试锁定更新源契约：`build.publish` 必须是 generic + `releases/latest/download`，防止以后回退到依赖 atom 的 provider。
+
+### 变更
+
+- 版本号 1.0.13。除此之外与 1.0.12 完全一致：文件架、桌宠、F3 可见性契约、语言、主题、数据格式均未改动。
+
+### 验证
+
+- 单元测试：632 项全部通过（含新增的更新源契约测试）。
+- 桌宠冻结校验：169 个文件与基线一致。
+- 按要求本轮不运行 E2E。
+
+### 已知限制
+
+- Windows 构建未做 Authenticode 签名，首次运行可能出现 SmartScreen「未知发布者」提示，请先核对 SHA-256。
+- 更新检查仍要求 `github.com` 与 `release-assets.githubusercontent.com` 可达；完全断网时静默失败，只写诊断日志。
+
+### 下载
+
+| 版本 | 文件 | 大小 |
+| :--- | :--- | ---: |
+| 安装版 | `TopShelf-Setup-1.0.13.exe` | 80,223,504 字节 |
+| 便携版 | `TopShelf-1.0.13-portable.exe` | 79,999,238 字节 |
+| ZIP | `TopShelf-1.0.13-win-x64.zip` | 107,865,641 字节 |
+
+SHA-256 见 Release 附件中的 `SHA256SUMS.txt`。
+
 ## v1.0.12 — 2026-12-14
 
 本版本重点补齐面向海外用户与长期维护所需的基础设施，同时保持文件架、桌宠与 F3 可见性契约不变。
