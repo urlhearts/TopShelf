@@ -5,7 +5,7 @@
 <h1 align="center">TopShelf</h1>
 
 <p align="center">
-  <strong>Press <code>F3</code> on Windows or <code>⌥ Space</code> on macOS, and your files and favorite apps line up instantly.</strong><br>
+  <strong>Press <code>F3</code> once and your files and favorite apps line up instantly.</strong><br>
   A translucent shelf that stays where you put it, plus a desktop cat named Duoduo who actually keeps you company.
 </p>
 
@@ -31,7 +31,7 @@
 </p>
 
 
-> **This repository only distributes built Windows and macOS binaries plus documentation. Source code is not provided; TopShelf is freeware, not open source.**
+> **This repository only distributes built Windows binaries and documentation. Source code is not provided; TopShelf is freeware, not open source.**
 > See [docs/PRIVACY.md](docs/PRIVACY.md): file contents, file lists and Windows usage records are read locally and never uploaded.
 > Official downloads are available in [Releases](https://github.com/urlhearts/TopShelf/releases). Third-party mirrors are listed below; verify your download with `SHA256SUMS.txt` after downloading.
 
@@ -113,40 +113,9 @@ Mirrors only forward the Release files from this repository; content is identica
 
 ---
 
-## macOS download (v1.0.13)
-
-The macOS build shares the same UI and interactions as Windows. It runs as a **menu bar app** by default (no Dock icon; turn on "Show Dock Icon" from the menu), and the default hotkey is `⌥ Space`.
-
-| Mac | Package | Size | Download |
-| :--- | :--- | ---: | :--- |
-| **Apple Silicon** (M1 and later) | DMG | 100.19 MiB | [TopShelf-1.0.13-mac-arm64.dmg](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-arm64.dmg) |
-| **Apple Silicon** (M1 and later) | ZIP | 96.74 MiB | [TopShelf-1.0.13-mac-arm64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-arm64.zip) |
-| **Intel** (x86_64) | DMG | 104.59 MiB | [TopShelf-1.0.13-mac-x64.dmg](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-x64.dmg) |
-| **Intel** (x86_64) | ZIP | 101.17 MiB | [TopShelf-1.0.13-mac-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-mac-x64.zip) |
-
-Checksums: [SHA256SUMS-mac-arm64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-arm64.txt) · [SHA256SUMS-mac-x64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-x64.txt)
-
-### First launch (unsigned, not notarized)
-
-The macOS build has no Apple Developer signature or notarization yet, so Gatekeeper will block the first launch. This is expected:
-
-1. Open the DMG and drag `TopShelf.app` into Applications.
-2. In Applications, **right-click TopShelf → Open**, then click **Open** again in the dialog.
-3. If it is still blocked, open **System Settings → Privacy & Security**, scroll to the bottom, find TopShelf and click **Open Anyway**.
-4. Afterwards a normal double-click works. For the ZIP build you can also run `xattr -dr com.apple.quarantine /Applications/TopShelf.app` once in Terminal (only if you trust the download source).
-
-> The global `⌥ Space` hotkey and keyboard/mouse reactions need permission: macOS asks on first use, or enable TopShelf under **System Settings → Privacy & Security → Accessibility / Input Monitoring**.
-
-Known limitations on macOS:
-
-- No auto-update yet; get new versions manually from [Releases](https://github.com/urlhearts/TopShelf/releases).
-- The smart folder does not read Windows usage records (that data source only exists on Windows), so it will not fill automatically for now.
-- Not yet on the Mac App Store.
-
----
 ## Quick start
 
-1. Windows: download and run the installer, or extract the ZIP and run `TopShelf.exe`. macOS: download the DMG for your architecture (or the ZIP), drag `TopShelf.app` into Applications, and see the Gatekeeper steps above for the first launch.
+1. Download and run the installer, or extract the ZIP and run `TopShelf.exe`.
 2. First launch: the desktop pet "Duoduo" appears and an 8-chapter onboarding guide opens.
 3. Press `F3` to show the shelf and press it again to hide it. You can also drag the shelf by the short handle at the top. To change the key, open the shelf menu → Settings → click the "呼出文件架" (shelf hotkey) row and press the new combination (function keys such as `F8` work alone; letters and digits need `Ctrl` / `Alt` / `Win`).
 4. Drag any file, folder, shortcut or app onto the shelf.
@@ -158,7 +127,7 @@ Known limitations on macOS:
 
 | Action | Shortcut |
 | :--- | :--- |
-| Show / hide the shelf | Windows: `F3`; macOS: `⌥ Space` (both changeable in Settings) |
+| Show / hide the shelf | `F3` (default; change it in Settings) |
 | Search | Click the search icon at the top of the shelf |
 | Select within the shelf | `↑` / `↓` |
 | Open the selected item | `Enter` |
@@ -201,7 +170,7 @@ This is intentional. The shelf is a persistent tool, not a popup. It only hides 
 <details>
 <summary><b>Where is my data stored? Will uninstalling delete it?</b></summary>
 <br>
-Settings, shelf items and the icon cache live in <code>%APPDATA%\topshelf</code> (<code>~/Library/Application Support/TopShelf</code> on macOS). The uninstaller does not delete this data by default; remove that folder manually if you want a full cleanup.
+Settings, shelf items and the icon cache live in <code>%APPDATA%\topshelf</code>. The uninstaller does not delete this data by default; remove that folder manually if you want a full cleanup.
 </details>
 
 <details>
@@ -212,19 +181,6 @@ Yes. The shelf remembers the monitor and position it was on and stays sharp at 1
 
 ---
 
-<details>
-<summary><b>macOS says "cannot be opened because the developer cannot be verified" — what do I do?</b></summary>
-<br>
-That is expected for an unsigned build. In Applications, right-click TopShelf → Open → Open again; or go to System Settings → Privacy & Security and click "Open Anyway" next to TopShelf. You only need to do this once.
-</details>
-
-<details>
-<summary><b>Why is there no Dock icon on macOS?</b></summary>
-<br>
-It runs as a menu bar app by default, with the icon in the top-right menu bar. To get a Dock icon back, click the menu bar icon → "Show Dock Icon"; the choice is remembered.
-</details>
-
----
 ## SHA-256 verification
 
 Run this in PowerShell:
@@ -241,21 +197,14 @@ ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.1
 9bb9bf38a6b15b5f2d6ae90689b995725e5670e546e21748805472e82d8dfd31  TopShelf-1.0.13-win-x64.zip
 ```
 
-macOS checksums (run `shasum -a 256 TopShelf-1.0.13-mac-*.dmg` in Terminal); full files: [SHA256SUMS-mac-arm64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-arm64.txt) and [SHA256SUMS-mac-x64.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS-mac-x64.txt).
+---
 
-```text
-79445ed7470a044132ba598a76533f0f7bd9c5b862d2599e4f7d82b2b690e6db  TopShelf-1.0.13-mac-arm64.dmg
-8d780581cdf289ed3b9bd5da64368dda01e6a25e3a9992490633ba6f547bb911  TopShelf-1.0.13-mac-arm64.zip
-7a9c3f66d75a1d8f1acf8b8618526b17b23fdb7f46ed8c92d4b3995a48e5f5c3  TopShelf-1.0.13-mac-x64.dmg
-c6837d10f16e92f93243c2ce5c48bec32018c7bbf02866d81fb7ee41a0b132cf  TopShelf-1.0.13-mac-x64.zip
-```
 ## System requirements
 
 - Windows 10 or Windows 11, 64-bit
 - 4 GB RAM or more recommended
 - About 400 MB of free disk space
-- Windows 7 / 8, 32-bit Windows and Linux are not supported
-- macOS 11 or later with Apple Silicon (M1 and later) or Intel x86_64; DMG and ZIP builds are provided for both
+- Windows 7 / 8, 32-bit Windows, macOS and Linux are not supported
 
 ---
 
