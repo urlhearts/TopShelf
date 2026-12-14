@@ -1,5 +1,3 @@
-60fabcab4ab90f8c6e686361283baf80b73500375375626fc670b67b1bdeb181  TopShelf-Setup-1.0.13.exe
-e19e97148a3003a7431c5033645ee6ee995e22d916fe165a0bd87aa8f9a1729d  TopShelf-Setup-1.0.13.exe.blockmap
-ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.13-portable.exe
-9bb9bf38a6b15b5f2d6ae90689b995725e5670e546e21748805472e82d8dfd31  TopShelf-1.0.13-win-x64.zip
-80587112ce2a06fce73a9ec3916608ef1496d1fcec2dfa8cfde53bccdca5bf62  latest.yml
+dc9fcb2973ed4fd2ab04b6db3ced94fed66a6f41da17ff98c4f2fb52beec4a6c  TopShelf-Setup-1.1.1.exe
+737cda022476df67f3145097a9b58472980fec2bacac0fb8969be213487ba4c4  TopShelf-1.1.1-portable.exe
+1d19fe93a9b911931d3db230aa33870f26ed1b6c83e5f3225d8643935a6f583d  TopShelf-1.1.1-win-x64.zip
