@@ -127,19 +127,12 @@ macOS 版与 Windows 版共用同一套界面与交互，默认以**菜单栏应
 
 ### 首次打开（未签名、未公证）
 
-macOS 版目前没有 Apple Developer 签名和公证，从网上下载后会被 Gatekeeper 拦截，**这是预期行为，不是文件真的损坏**。
+macOS 版目前没有 Apple Developer 签名和公证，首次打开会被 Gatekeeper 拦截，这是预期行为：
 
 1. 打开 DMG，把 `TopShelf.app` 拖进「应用程序」。
-2. **如果提示「TopShelf 已损坏，建议移到废纸篓」——这是未签名版本的正常提示**，打开「终端」，执行：
-
-   ```bash
-   sudo xattr -cr /Applications/TopShelf.app
-   open /Applications/TopShelf.app
-   ```
-
-   执行完就能正常打开。（提示 `Operation not permitted` 时先去点「允许」再重试，或改用 `xattr -cr` 不带 sudo；只有在你信任下载来源时才这么做。）
-3. 如果提示的是「无法打开，因为无法验证开发者」：在「应用程序」里**右键 TopShelf → 打开**，弹窗里再点一次「打开」；或到「系统设置 → 隐私与安全性」底部点「仍要打开」。
-4. 之后正常双击即可。ZIP 版同理，先解压出 `.app`、拖进「应用程序」，再执行上面的 `xattr -cr`。
+2. 在「应用程序」里**右键点击 TopShelf → 打开**，在弹窗里再点一次「打开」。
+3. 如果仍被拦截：打开「系统设置 → 隐私与安全性」，在页面底部找到 TopShelf，点「仍要打开」。
+4. 之后正常双击即可。用 ZIP 版时，也可以在终端执行一次 `xattr -dr com.apple.quarantine /Applications/TopShelf.app` 解除隔离标记（仅在你信任下载来源时使用）。
 
 > 全局快捷键 `⌥ Space` 与键鼠互动需要授权：首次使用时会弹窗，或在「系统设置 → 隐私与安全性 → 辅助功能 / 输入监控」中勾选 TopShelf。
 
@@ -222,9 +215,9 @@ macOS 版当前限制：
 ---
 
 <details>
-<summary><b>macOS 提示「已损坏」或「无法验证开发者」怎么办？</b></summary>
+<summary><b>macOS 提示「无法打开，因为无法验证开发者」怎么办？</b></summary>
 <br>
-都是未签名版本的正常提示，不是文件坏了。先把 App 放进「应用程序」，然后在终端执行 <code>sudo xattr -cr /Applications/TopShelf.app</code>，再 <code>open /Applications/TopShelf.app</code> 即可。如果只是「无法验证开发者」，也可以在「应用程序」里右键 TopShelf → 打开 → 再点一次「打开」，或到「系统设置 → 隐私与安全性」底部点「仍要打开」。只需要做一次。
+这是未签名版本的正常提示。到「应用程序」里右键点 TopShelf → 打开 → 再点一次「打开」；或者到「系统设置 → 隐私与安全性」，在底部点 TopShelf 旁边的「仍要打开」。只需要做一次。
 </details>
 
 <details>

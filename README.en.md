@@ -128,19 +128,12 @@ Checksums: [SHA256SUMS-mac-arm64.txt](https://github.com/urlhearts/TopShelf/rele
 
 ### First launch (unsigned, not notarized)
 
-The macOS build has no Apple Developer signature or notarization yet, so Gatekeeper will block the first launch. **This is expected, not a corrupted download.**
+The macOS build has no Apple Developer signature or notarization yet, so Gatekeeper will block the first launch. This is expected:
 
 1. Open the DMG and drag `TopShelf.app` into Applications.
-2. **If macOS says "TopShelf is damaged and can't be opened" (the usual message for unsigned builds)**, open Terminal and run:
-
-   ```bash
-   sudo xattr -cr /Applications/TopShelf.app
-   open /Applications/TopShelf.app
-   ```
-
-   If you see `Operation not permitted`, approve the prompt and retry, or drop `sudo`. Only do this if you trust the download source.
-3. If instead macOS says the developer cannot be verified: in Applications, **right-click TopShelf → Open**, then click **Open** again; or use **System Settings → Privacy & Security → Open Anyway**.
-4. Afterwards a normal double-click works. For the ZIP build, extract the `.app`, move it to Applications and run the same `xattr -cr`.
+2. In Applications, **right-click TopShelf → Open**, then click **Open** again in the dialog.
+3. If it is still blocked, open **System Settings → Privacy & Security**, scroll to the bottom, find TopShelf and click **Open Anyway**.
+4. Afterwards a normal double-click works. For the ZIP build you can also run `xattr -dr com.apple.quarantine /Applications/TopShelf.app` once in Terminal (only if you trust the download source).
 
 > The global `⌥ Space` hotkey and keyboard/mouse reactions need permission: macOS asks on first use, or enable TopShelf under **System Settings → Privacy & Security → Accessibility / Input Monitoring**.
 
@@ -220,9 +213,9 @@ Yes. The shelf remembers the monitor and position it was on and stays sharp at 1
 ---
 
 <details>
-<summary><b>macOS says the app "is damaged" or "cannot be verified" — what do I do?</b></summary>
+<summary><b>macOS says "cannot be opened because the developer cannot be verified" — what do I do?</b></summary>
 <br>
-Both are normal for an unsigned build; the file is not actually corrupted. Move the app to Applications, then run <code>sudo xattr -cr /Applications/TopShelf.app</code> followed by <code>open /Applications/TopShelf.app</code> in Terminal. If you only see the "cannot be verified" message, right-click TopShelf → Open → Open again, or use System Settings → Privacy &amp; Security → Open Anyway. You only need to do this once.
+That is expected for an unsigned build. In Applications, right-click TopShelf → Open → Open again; or go to System Settings → Privacy & Security and click "Open Anyway" next to TopShelf. You only need to do this once.
 </details>
 
 <details>
