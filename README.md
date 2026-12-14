@@ -5,7 +5,7 @@
 <h1 align="center">TopShelf</h1>
 
 <p align="center">
-  <strong>按一下 <code>F3</code>，桌面上的文件和常用应用立刻排好队。</strong><br>
+  <strong>按一下 <code>F3</code>（可自定义），桌面上的文件和常用应用立刻排好队。</strong><br>
   一个不会乱跑的半透明文件架，和一只真的会陪着你的桌面猫猫「多多」。
 </p>
 
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.11-2ea44f" alt="Release v1.0.11"></a>
   <img src="https://img.shields.io/badge/size-72.7%20MB-8957e5" alt="73.9 MB">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f" alt="MIT License"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
@@ -30,7 +30,8 @@
 </p>
 
 
-> **本仓库只发布已构建的 Windows 程序与使用资料，不提供源码。**
+> **本仓库只发布已构建的 Windows 程序与使用资料，不提供源码；软件为免费使用（Freeware），不是开源项目。**
+> 隐私说明见 [docs/PRIVACY.md](docs/PRIVACY.md)：文件内容、文件列表和 Windows 使用记录都只在本机读取，不会上传。
 > 官方下载在本仓库的 [Releases](https://github.com/urlhearts/TopShelf/releases) 提供；下方另列第三方加速镜像，下载后请用 `SHA256SUMS.txt` 校验。
 
 ---
@@ -80,15 +81,15 @@
 
 ---
 
-## 下载 v1.0.11
+## 下载 v1.0.12
 
 | 版本 | 适合场景 | 大小 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 73.89 MiB | [TopShelf-Setup-1.0.11.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
-| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 73.68 MiB | [TopShelf-1.0.11-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
-| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 99.98 MiB | [TopShelf-1.0.11-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
+| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.51 MiB | [TopShelf-Setup-1.0.12.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) |
+| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.29 MiB | [TopShelf-1.0.12-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) |
+| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.87 MiB | [TopShelf-1.0.12-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt)
+校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt)
 
 ### 下载慢？使用加速镜像
 
@@ -96,10 +97,10 @@
 
 | 文件 | 推荐镜像 | 备用镜像 |
 | :--- | :--- | :--- |
-| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-Setup-1.0.11.exe) |
-| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-portable.exe) |
-| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/TopShelf-1.0.11-win-x64.zip) |
-| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) |
+| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) |
 
 ### 应该选哪个？
 
@@ -115,8 +116,8 @@
 
 1. 下载并运行安装版，或解压 ZIP 后运行 `TopShelf.exe`。
 2. 首次启动：桌面宠物「多多」出现，并打开 8 章新手引导。
-3. 按 `F3` 显示文件架，再按一次收起；也可以用顶部短横拖动它的位置。
-4. 把任意文件、文件夹、快捷方式或应用拖进文件架。
+3. 按 `F3` 显示文件架，再按一次收起；也可以用顶部短横拖动它的位置。想换键？打开文件架菜单 →「设置」→ 点击「呼出文件架」一行，直接按下新组合（功能键如 `F8` 可单按，字母或数字需搭配 `Ctrl` / `Alt` / `Win`）。
+4. 把任意文件、文件夹、快捷方式或应用拖进文件架；也可以按 `Ctrl + V` 把剪贴板里的图片直接存进文件架。
 5. 双击第一格的 **TopShelf 文件夹**，查看 Windows 使用频率最高的 10 个文件。
 
 ---
@@ -125,8 +126,9 @@
 
 | 操作 | 快捷键 |
 | :--- | :--- |
-| 显示 / 收起文件架 | `F3` |
+| 显示 / 收起文件架 | `F3`（默认，可在设置中修改） |
 | 搜索 | 点击文件架顶部的搜索图标 |
+| 粘贴剪贴板图片 | `Ctrl + V` |
 | 文件架内选择 | `↑` / `↓` |
 | 打开选中文件 | `Enter` |
 | 在资源管理器中定位 | `Shift + Enter` |
@@ -134,6 +136,8 @@
 | 打开动作栏 | `Tab` / `Ctrl + K` |
 | 快速预览 | `Space` |
 | 返回上一级或收起 | `Esc` |
+
+固定的文件会排在最前，但仍可随时取消固定。
 
 完整说明见 **[使用指南](docs/USER-GUIDE.md)**。
 
@@ -184,15 +188,15 @@
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.0.11.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.0.12.exe -Algorithm SHA256
 ```
 
-将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.11/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
+将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
 
 ```text
-605996FC4A45182E4667BDE0ECEFB6AEC4B72FA27F90EF28A1CA0D9D038A8E48  TopShelf-Setup-1.0.11.exe
-BB88688FD1BA2D9FC8AF6BBD138B2979748831E9BB2224B85BA227FD23C6DA3A  TopShelf-1.0.11-portable.exe
-36483D39C6D3E1DE0E8E256F40E9A45B393ED7BCCA1C476C6DA3725751D6D925  TopShelf-1.0.11-win-x64.zip
+A160BD18EF10C9C1A440EC743D446601E13C5A74139E9C06D4A919E199027FE7  TopShelf-Setup-1.0.12.exe
+8DFE996C38F02CFE4DB39B9AC6EA551115FA7889EDD9E8DE2F93649ADC2908A4  TopShelf-1.0.12-portable.exe
+D9F641D679635E406CCB6297195FFDACD0BF6472A3E18A3A7A8104372E0DFD34  TopShelf-1.0.12-win-x64.zip
 ```
 
 ---
@@ -216,13 +220,13 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 
 ## 版本说明
 
-- 当前版本：**v1.0.11**
-- 发布日期：**2026-12-12**
+- 当前版本：**v1.0.12**
+- 发布日期：**2026-12-14**
 - 发行说明：[docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
 ---
 
 ## 许可与第三方组件
 
-TopShelf 使用 [MIT License](LICENSE) 发布。随程序分发的第三方组件和素材继续遵循各自许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+TopShelf 是免费软件（Freeware），可免费用于个人或商业用途，但不允许转售、重新打包或发布修改版；完整条款见 [LICENSE](LICENSE)。随程序分发的第三方组件和素材继续遵循各自许可，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
