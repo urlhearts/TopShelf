@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.12-2ea44f" alt="Release v1.0.12"></a>
-  <img src="https://img.shields.io/badge/size-72.7%20MB-8957e5" alt="73.9 MB">
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.0.13-2ea44f" alt="Release v1.0.13"></a>
+  <img src="https://img.shields.io/badge/size-76.5%20MB-8957e5" alt="76.5 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.0.12-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.12">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.0.13-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.0.13">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -47,7 +47,7 @@
 ## 它是怎么工作的
 
 <p align="center">
-  <img src="./assets/readme/demo-shelf-v1.0.11.gif" width="720"
+  <img src="./assets/readme/demo-shelf.gif" width="720"
     alt="按 F3 呼出 TopShelf，把 Chrome、Excel 和文件夹拖进文件架，拖动两个图标交换位置，再按 F3 收起">
   <br>
   <sub>真实操作：按 <code>F3</code> 呼出 → 从桌面拖入文件 → 拖动交换位置 → 再按 <code>F3</code> 收起</sub>
@@ -81,15 +81,15 @@
 
 ---
 
-## 下载 v1.0.12
+## 下载 v1.0.13
 
 | 版本 | 适合场景 | 大小 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.51 MiB | [TopShelf-Setup-1.0.12.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) |
-| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.29 MiB | [TopShelf-1.0.12-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) |
-| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.87 MiB | [TopShelf-1.0.12-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) |
+| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.51 MiB | [TopShelf-Setup-1.0.13.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) |
+| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.29 MiB | [TopShelf-1.0.13-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) |
+| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.87 MiB | [TopShelf-1.0.13-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt)
+校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt)
 
 ### 下载慢？使用加速镜像
 
@@ -97,10 +97,10 @@
 
 | 文件 | 推荐镜像 | 备用镜像 |
 | :--- | :--- | :--- |
-| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-Setup-1.0.12.exe) |
-| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-portable.exe) |
-| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/TopShelf-1.0.12-win-x64.zip) |
-| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-Setup-1.0.13.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/TopShelf-1.0.13-win-x64.zip) |
+| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) |
 
 ### 应该选哪个？
 
@@ -188,15 +188,15 @@
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.0.12.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.0.13.exe -Algorithm SHA256
 ```
 
-将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.12/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
+将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.0.13/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
 
 ```text
-A160BD18EF10C9C1A440EC743D446601E13C5A74139E9C06D4A919E199027FE7  TopShelf-Setup-1.0.12.exe
-8DFE996C38F02CFE4DB39B9AC6EA551115FA7889EDD9E8DE2F93649ADC2908A4  TopShelf-1.0.12-portable.exe
-D9F641D679635E406CCB6297195FFDACD0BF6472A3E18A3A7A8104372E0DFD34  TopShelf-1.0.12-win-x64.zip
+60fabcab4ab90f8c6e686361283baf80b73500375375626fc670b67b1bdeb181  TopShelf-Setup-1.0.13.exe
+ae86ea696ec114c13b878738403cbf4f43bdd7868d7b4516fcab90bbbe2e2b1a  TopShelf-1.0.13-portable.exe
+9bb9bf38a6b15b5f2d6ae90689b995725e5670e546e21748805472e82d8dfd31  TopShelf-1.0.13-win-x64.zip
 ```
 
 ---
@@ -220,7 +220,7 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 
 ## 版本说明
 
-- 当前版本：**v1.0.12**
+- 当前版本：**v1.0.13**
 - 发布日期：**2026-12-14**
 - 发行说明：[docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
