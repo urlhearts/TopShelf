@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.1-2ea44f" alt="Release v1.1.1"></a>
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.2-2ea44f" alt="Release v1.1.2"></a>
   <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.5 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20TopShelf%20v1.1.1-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.1">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20Download%20TopShelf%20v1.1.2-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.2">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -83,7 +83,7 @@ Four steps are all it takes:
 
 ---
 
-## Same Wi-Fi, drag it across (new in 1.1.1)
+## Same Wi-Fi, drag it across (new in 1.1.2)
 
 Install TopShelf on two Windows PCs on the same Wi-Fi / LAN, click the **LAN transfer** button to the right of the shelf search button, and a standalone window opens; the other device appears in the nearby devices list. Drag files or folders onto a device card or the drop area to send a **copy**.
 
@@ -95,15 +95,15 @@ Install TopShelf on two Windows PCs on the same Wi-Fi / LAN, click the **LAN tra
 
 ---
 
-## Download v1.1.1
+## Download v1.1.2
 
 | Edition | Best for | Size | Download |
 | :--- | :--- | ---: | :--- |
-| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 76.60 MiB | [TopShelf-Setup-1.1.1.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
-| **Portable** | No installation, a single EXE; self-extracts on every launch | 76.39 MiB | [TopShelf-1.1.1-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
-| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 102.99 MiB | [TopShelf-1.1.1-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
+| **Installer** (recommended) | Long-term daily use; choose the install path, creates desktop and Start menu shortcuts, fastest startup | 76.60 MiB | [TopShelf-Setup-1.1.2.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) |
+| **Portable** | No installation, a single EXE; self-extracts on every launch | 76.39 MiB | [TopShelf-1.1.2-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) |
+| **ZIP** | Extract once and run `TopShelf.exe`; good for green/portable deployment | 102.99 MiB | [TopShelf-1.1.2-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) |
 
-Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt)
+Checksums: [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt)
 
 ### Slow download? Use a mirror
 
@@ -111,10 +111,10 @@ Mirrors only forward the Release files from this repository; content is identica
 
 | File | Recommended mirror | Backup mirror |
 | :--- | :--- | :--- |
-| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
-| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
-| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
-| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) |
+| Installer | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) |
+| Portable | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) |
+| ZIP | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) |
+| Checksums | [Fast download](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) | [Backup](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) |
 
 ### Which one should I choose?
 
@@ -220,15 +220,15 @@ Yes. The shelf remembers the monitor and position it was on and stays sharp at 1
 Run this in PowerShell:
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.1.1.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.1.2.exe -Algorithm SHA256
 ```
 
-Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
+Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
 
 ```text
-DC9FCB2973ED4FD2AB04B6DB3CED94FED66A6F41DA17FF98C4F2FB52BEEC4A6C  TopShelf-Setup-1.1.1.exe
-737CDA022476DF67F3145097A9B58472980FEC2BACAC0FB8969BE213487BA4C4  TopShelf-1.1.1-portable.exe
-1D19FE93A9B911931D3DB230AA33870F26ED1B6C83E5F3225D8643935A6F583D  TopShelf-1.1.1-win-x64.zip
+D11463EFBEB95EA013AB9482123EF6A9E664884B4DDD17D5283477156BC5E84A  TopShelf-Setup-1.1.2.exe
+57FF8B86BD7B67F1E98303064559100AE163822A8F595D122F6174D60A8CA6B4  TopShelf-1.1.2-portable.exe
+97C828D97DEA16B687A3D083919429ED86ACD79B59161AF8564567CC2309BA89  TopShelf-1.1.2-win-x64.zip
 ```
 
 ---
@@ -252,7 +252,7 @@ See the **[privacy notice](docs/PRIVACY.md)** for details (Chinese).
 
 ## Release information
 
-- Current version: **v1.1.1**
+- Current version: **v1.1.2**
 - Release date: **2026-12-14**
 - Release notes: [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
