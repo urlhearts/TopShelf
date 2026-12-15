@@ -5,14 +5,14 @@
 <h1 align="center">TopShelf</h1>
 
 <p align="center">
-  <strong>Press <code>F3</code> once and your files and favorite apps line up instantly.</strong><br>
-  A translucent shelf that stays where you put it, plus a desktop cat named Duoduo who actually keeps you company.
+  <strong>Press <code>F3</code>. Your Windows file shelf stays right where you need it.</strong><br>
+  A persistent file shelf that stays open while you switch windows, stores paths only, and never moves your source files. Free, no account, no work-file uploads.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.3-2ea44f" alt="Release v1.1.3"></a>
-  <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.5 MB">
+  <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.6 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
@@ -30,31 +30,36 @@
   <a href="./README.md">中文</a> &nbsp;|&nbsp; <b>English</b>
 </p>
 
-
 > **This repository only distributes built Windows binaries and documentation. Source code is not provided; TopShelf is freeware, not open source.**
-> See [docs/PRIVACY.md](docs/PRIVACY.md): file contents, file lists and Windows usage records are read locally and never uploaded.
+> See [docs/PRIVACY.md](docs/PRIVACY.md): file contents, file lists and Windows usage records are read locally and are not uploaded.
 > Official downloads are available in [Releases](https://github.com/urlhearts/TopShelf/releases). Third-party mirrors are listed below; verify your download with `SHA256SUMS.txt` after downloading.
 
 ---
 
 ## TopShelf at a glance
 
-| ⚡ One press of `F3` (customizable) | 🗂️ No capacity limit | 🐾 A cat that keeps you company | 🔍 No more digging through folders |
+| ⚡ F3 to open. Stays open. | 🗂️ Room for everything | 🔍 Find files without folder digging | 🔒 Free, local-first, no account |
 | :--- | :--- | :--- | :--- |
-| The translucent shelf stays pinned to the top-right of your work area. Clicking a web page, typing, or `Alt+Tab` will not dismiss it - only another `F3` or the close button does. | A 5-column grid wraps automatically and scrolls inside the panel after 3 rows. The root shelf has no item limit: files, folders, `.exe`, archives and scripts all work. | Duoduo has its own animations, expressions, radial menu and keyboard/mouse reactions. Its lifecycle is completely independent of the shelf - `F3` never makes it disappear. | Search across Chinese, full pinyin, pinyin initials and path fragments, with up to 50 results. `Tab` / `Ctrl+K` opens the action bar, `Space` gives a quick preview. |
+| The translucent shelf stays pinned to the top-right of your work area. Clicking a web page, typing or pressing `Alt+Tab` will not dismiss it; only `F3`, Close or the tray command hides it. | A 5-column grid wraps automatically, with no item limit at the root shelf and scrolling after 3 rows. Files, folders, `.exe` files, archives and scripts all work. Paths are stored as references; source files are never moved or overwritten. | Search Chinese names, full pinyin, pinyin initials and path fragments, with up to 50 results. The first cell is the **TopShelf smart folder**, showing the 10 most-used files from Windows' local usage records (empty on first install). Keyboard navigation and `Space` quick preview are built in. | No sign-up, no telemetry, no uploads of file contents or file lists. LAN transfers are peer-to-peer and never route through a developer server. |
+
+<p align="center">
+  <img src="./assets/screenshots/v1.1.3/topshelf-main-en-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf interface illustration: Press F3. Your Windows file shelf stays right where you need it.">
+  <br>
+  <sub>Interface illustration — rendered from the real v1.1.3 interface · not a live screen recording</sub>
+</p>
 
 ---
 
 ## How it works
 
 <p align="center">
-  <img src="./assets/readme/demo-shelf-v1.0.11.gif" width="720"
-    alt="Press F3 to open TopShelf, drag Chrome, Excel and a folder onto the shelf, drag two icons to swap them, then press F3 to close">
+  <img src="./assets/readme/demo-shelf.gif" width="720"
+    alt="Older real-interaction GIF: press F3 to open TopShelf, drag files onto the shelf, drag two icons to swap them, then press F3 to close">
   <br>
-  <sub>Real interaction: press <code>F3</code> to open → drag files in from the desktop → drag to swap positions → press <code>F3</code> again to close</sub>
+  <sub>Older real-interaction demo (only <code>F3</code> open, drop, swap and close). It does not include v1.1.3 changes such as LAN transfer and is not a recording of the current version.</sub>
 </p>
 
-Four steps are all it takes:
+The four basic steps:
 
 | Step | What you do | What happens |
 | :---: | :--- | :--- |
@@ -67,31 +72,60 @@ Four steps are all it takes:
 
 ---
 
+## Five actions once an item is selected
+
+Press `Tab` or `Ctrl + K` to open the action bar. There are **five file actions**:
+
+| Action | What it does |
+| :--- | :--- |
+| **Open** | Opens the item with its default app, or enters a folder |
+| **Reveal in File Explorer** | Opens File Explorer with the item selected |
+| **Copy path** | Copies the full path to the clipboard |
+| **Compress to ZIP** | Compresses the selected file or folder into a ZIP archive |
+| **Copy file** | Puts the path on the clipboard as a Windows file-drop list, ready to paste into chat, email or File Explorer. It is not the Windows share sheet and does not move the source file |
+
+"Pin to front" changes display order inside the shelf only; it does not alter files on disk.
+
+---
+
 ## What makes TopShelf different
 
 | Capability | **TopShelf** | Traditional desktop organizers | Launchers / search tools |
 | :--- | :--- | :--- | :--- |
-| How it opens | One `F3` press; the panel stays open | Always on the desktop, or double-click | A hotkey opens a search box |
-| Focus behavior | **Stays visible**; only `F3` / close can dismiss it | Depends on the tool | Usually closes right after you pick something |
-| Capacity | **Unlimited root shelf**, 5-column wrap with scrolling | Manual grouping | Rarely shows files persistently |
-| Smart view | First cell is a fixed **Windows global top-10 most-used** folder | Requires manual grouping | Has history, but not on the desktop |
-| Search | Chinese / pinyin / paths, in the same panel as the shelf | Mostly filename matching | Very powerful, but usually a separate window |
-| Cross-PC transfer | **Drag onto a device card on the same Wi-Fi, peer to peer** | Usually needs a cloud drive or shared folder | Usually requires a cloud sign-in |
-| Desktop pet | Built-in "Duoduo", decoupled from the shelf | None | None |
-| Data | **Fully local, no account** | Local or cloud, depending on the product | Most require an account or cloud sync |
-| Price | **Free** | Often paid | Often subscription-based |
+| How it opens | One `F3` press; the panel appears on demand | Always on the desktop, or double-click | A hotkey opens a search box |
+| Focus behavior | **Stays visible**; only `F3`, Close or a tray command hides it | Depends on the product | Usually closes after you pick something |
+| Capacity | **Unlimited root shelf**, 5-column wrap with scrolling | Depends on grouping | Rarely shows files persistently |
+| Smart view | First cell is a fixed **TopShelf smart folder** showing the 10 most-used files from Windows' local usage records | Manual grouping required | Has history, but not on the desktop |
+| Search | Chinese / pinyin / paths, inside the same panel | Depends on the product | Usually a separate window or command palette |
+| Cross-PC transfer | **Drag onto a device card on the same private LAN, peer to peer** | Usually needs a cloud drive or shared folder | Depends on the product |
+| Data and account | **Free, no account, no work-file uploads** | Depends on the product | Depends on the product |
+| Desktop pet | Optional companion "Duoduo", decoupled from the shelf | None | None |
+
+See **[How TopShelf compares](docs/COMPARISON.md)** for a fuller selection guide.
 
 ---
 
 ## Same Wi-Fi, drag it across (LAN transfer)
 
-Install TopShelf on two Windows PCs on the same Wi-Fi / LAN, click the **LAN transfer** button to the right of the shelf search button, and a standalone window opens; the other device appears in the nearby devices list. Drag files or folders onto a device card or the drop area to send a **copy**.
+Install TopShelf on two Windows PCs on the same Wi-Fi / LAN, click the **LAN transfer** button to the right of the shelf search button, and a standalone window opens. The other device appears in the nearby devices list. Drag files or folders onto a device card or the drop area to send a **copy**.
 
-- **Off by default**: nothing listens, broadcasts or goes online until you enable it.
-- **Pairing required**: enter the same 6-digit code on both PCs the first time; unpaired devices cannot send.
-- **Source stays put**: the sender only reads the source; the receiver only writes a new copy in its receive folder. Name clashes get a `(2)` suffix, never overwritten.
-- **Never auto-runs**: received files are not opened, executed or extracted automatically.
-- **Fully local**: private IPv4 LAN only, peer to peer, no developer server and no account.
+- **On by default since v1.1.3; one-switch off**: the switch in the window's top bar controls transfers. Turning it off immediately stops listening and broadcasting. A saved "off" state persists across restarts.
+- **Pairing required**: confirm the same 6-digit code on both PCs the first time. The code is valid for 120 seconds; five wrong attempts trigger a 5-minute lockout.
+- **Source stays put**: the sender only reads the source; the receiver writes a new copy in its receive folder. Name clashes get a `(2)` or `(3)` suffix, never overwritten.
+- **Never auto-runs**: received files are not opened, executed or extracted automatically. The last 50 transfers are listed locally.
+- **Peer to peer**: private RFC1918 IPv4 LAN only, with no developer server, account or cloud drive.
+
+<p align="center">
+  <img src="./assets/screenshots/v1.1.3/topshelf-lan-en-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf v1.1.3 LAN transfer interface illustration">
+  <br>
+  <sub>Interface illustration — rendered from the real v1.1.3 interface · not a live screen recording. The v1.1.3 English renderer still shows a few untranslated LAN labels; they are preserved as rendered.</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/screenshots/v1.1.3/topshelf-lan-demo-960x600-v1.1.3.gif" width="720" alt="TopShelf v1.1.3 LAN transfer composite demo: 6-digit pairing, transfer and switch off">
+  <br>
+  <sub>Composite demo animation — interface illustration rendered from the real v1.1.3 interface, not a live screen recording. Chinese UI labels are shown; <code>Demo-PC-A</code> / <code>Demo-PC-B</code> and pairing code <code>000000</code> are synthetic examples.</sub>
+</p>
 
 ---
 
@@ -129,25 +163,11 @@ Mirrors only forward the Release files from this repository; content is identica
 ## Quick start
 
 1. Download and run the installer, or extract the ZIP and run `TopShelf.exe`.
-2. First launch: the desktop pet "Duoduo" appears and an 8-chapter onboarding guide opens.
+2. First launch opens the onboarding guide; the desktop pet "Duoduo" is an optional companion and does not affect shelf use.
 3. Press `F3` to show the shelf and press it again to hide it. You can also drag the shelf by the short handle at the top. To change the key, open the shelf menu → Settings → click the "呼出文件架" (shelf hotkey) row and press the new combination (function keys such as `F8` work alone; letters and digits need `Ctrl` / `Alt` / `Win`).
-4. Drag any file, folder, shortcut or app onto the shelf.
-5. Double-click the **TopShelf folder** in the first cell to see the 10 most-used files on Windows.
-6. To send files to another PC on the same Wi-Fi, enable **LAN transfer** in Settings, pair the devices, then drag files onto the other device card.
-
----
-
-## macOS build (preview)
-
-The macOS build shares the same code and interface as Windows:
-
-1. Download `TopShelf-<version>-mac-arm64.dmg` (Apple silicon) or `TopShelf-<version>-mac-x64.dmg` (Intel) from [Releases](https://github.com/urlhearts/TopShelf/releases).
-2. Builds are currently **unsigned and not notarized**. If macOS says the developer cannot be verified, open **System Settings → Privacy & Security** and click **Open Anyway**, or right-click the app → **Open**.
-3. TopShelf lives in the menu bar and hides the Dock icon by default; enable **Show Dock icon** from the menu if you prefer both.
-4. The default shortcut is `⌥ Space`. Change it in the shelf → Settings → "Show shelf".
-5. The desktop pet is enabled on first launch. Auto-update is not wired up for macOS yet, so check Releases for new versions.
-
-> To let the pet react to global keyboard and mouse input, allow TopShelf in **System Settings → Privacy & Security → Accessibility**. Without it the pet still drags and responds to clicks inside its own window.
+4. Drag any file, folder, shortcut or app onto the shelf. Press `Ctrl + V` to save a clipboard image as a local shelf item.
+5. Double-click the **TopShelf smart folder** in the first cell to see the 10 most-used files from Windows' local usage records.
+6. To send files to another PC on the same LAN, click **LAN transfer** to the right of the search button, pair the devices, then drag files onto the other device card.
 
 ---
 
@@ -157,6 +177,7 @@ The macOS build shares the same code and interface as Windows:
 | :--- | :--- |
 | Show / hide the shelf | `F3` (default; change it in Settings) |
 | Search | Click the search icon at the top of the shelf |
+| Paste clipboard image | `Ctrl + V` |
 | Select within the shelf | `↑` / `↓` |
 | Open the selected item | `Enter` |
 | Reveal in File Explorer | `Shift + Enter` |
@@ -165,7 +186,7 @@ The macOS build shares the same code and interface as Windows:
 | Quick preview | `Space` |
 | Go back one level or close | `Esc` |
 
-The full guide is currently available in Chinese: **[User Guide](docs/USER-GUIDE.md)**.
+The full guide is currently available in Chinese: **[User Guide](docs/USER-GUIDE.md)**. See also **[FAQ](docs/FAQ.md)**.
 
 ---
 
@@ -174,25 +195,31 @@ The full guide is currently available in Chinese: **[User Guide](docs/USER-GUIDE
 <details>
 <summary><b>The shelf is empty after installation. Is that normal?</b></summary>
 <br>
-Yes. TopShelf does not ship with sample files and does not import your whole desktop. Items you drag in manually are kept permanently. The TopShelf folder in the first cell gradually fills with your 10 most-used files as you use your PC.
+Yes. TopShelf does not ship with sample files and does not import your whole desktop. Items you drag in manually are kept permanently. The **TopShelf smart folder** in the first cell starts empty after a fresh install and gradually fills with the 10 most-used files from Windows' local usage records as you use your PC.
 </details>
 
 <details>
-<summary><b>Where do the 10 files in the TopShelf folder come from?</b></summary>
+<summary><b>Where do the 10 files in the TopShelf smart folder come from?</b></summary>
 <br>
-They come from Windows' local usage records (program launch counts + recent documents) and cover all file types, not just applications. Counting starts from zero on a fresh install. Anything ranked 11th or lower does not enter the folder but can still be found on the shelf and in search.
+They come from Windows' local usage records (program launch counts + recent documents) and cover all file types, not just applications. Counting starts from zero on a fresh install. Anything ranked 11th or lower does not enter the TopShelf smart folder but can still be found on the shelf and in search.
 </details>
 
 <details>
 <summary><b>Does LAN transfer move my source files, or need the internet?</b></summary>
 <br>
-No. The sender only reads the source; the receiver writes a new copy and adds a numeric suffix instead of overwriting. Transfers stay on your private Wi-Fi / LAN, peer to peer, with no developer server and no account. The feature is off by default and stops listening and broadcasting when disabled.
+No. The sender only reads the source; the receiver writes a new copy and adds a numeric suffix instead of overwriting. Transfers stay on your private IPv4 LAN, peer to peer, with no developer server and no account. The feature is on by default since v1.1.3 and can be turned off with the switch in the transfer window's top bar; turning it off immediately stops listening and broadcasting.
 </details>
 
 <details>
 <summary><b>Does dragging a file onto the shelf move it?</b></summary>
 <br>
 No. TopShelf only stores a path reference. It never moves, copies or renames the source file. Removing an entry from the shelf only removes the reference.
+</details>
+
+<details>
+<summary><b>Where are clipboard images saved?</b></summary>
+<br>
+They are saved to <code>%APPDATA%\topshelf\clipboard-images</code> and added to the shelf as a new item. The original image on the clipboard is left untouched. Repeated pastes get <code>(2)</code>, <code>(3)</code> suffixes instead of overwriting earlier screenshots.
 </details>
 
 <details>
@@ -204,7 +231,7 @@ This is intentional. The shelf is a persistent tool, not a popup. It only hides 
 <details>
 <summary><b>Where is my data stored? Will uninstalling delete it?</b></summary>
 <br>
-Settings, shelf items and the icon cache live in <code>%APPDATA%\topshelf</code>. The uninstaller does not delete this data by default; remove that folder manually if you want a full cleanup.
+Settings, shelf items, clipboard images (<code>clipboard-images</code>), transfer history and local statistics live in <code>%APPDATA%\topshelf</code>. The uninstaller does not delete this data by default; remove that folder manually if you want a full cleanup.
 </details>
 
 <details>
@@ -226,16 +253,16 @@ Get-FileHash .\TopShelf-Setup-1.1.3.exe -Algorithm SHA256
 Compare the output with [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/SHA256SUMS.txt). The three checksums are also stored in [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt).
 
 ```text
-092CDEC32E5297C32B8255BD5E806577653CD980AD38E3EC3FA1D7CD87233528  TopShelf-Setup-1.1.3.exe
-699F1352AF72226AA207263EA5684C146B38A91884D5443CDFE1A6BD34B0296D  TopShelf-1.1.3-portable.exe
-E51FBE2E6CBC63C45F206798328C3CC32C2EEB45CEC253CF56477F31063F90DA  TopShelf-1.1.3-win-x64.zip
+092cdec32e5297c32b8255bd5e806577653cd980ad38e3ec3fa1d7cd87233528  TopShelf-Setup-1.1.3.exe
+699f1352af72226aa207263ea5684c146b38a91884d5443cdfe1a6bd34b0296d  TopShelf-1.1.3-portable.exe
+e51fbe2e6cbc63c45f206798328c3cc32c2eeb45cec253cf56477f31063f90da  TopShelf-1.1.3-win-x64.zip
 ```
 
 ---
 
 ## System requirements
 
-- Windows 10 or Windows 11, 64-bit, or macOS 13+ (Apple silicon or Intel)
+- Windows 10 or Windows 11, 64-bit
 - 4 GB RAM or more recommended
 - About 400 MB of free disk space
 - Windows 7 / 8, 32-bit Windows and Linux are not supported
@@ -260,4 +287,4 @@ See the **[privacy notice](docs/PRIVACY.md)** for details (Chinese).
 
 ## License and third-party components
 
-TopShelf is freeware: free for personal and commercial use, but resale, repackaging and redistribution of modified builds are not permitted. See [LICENSE](LICENSE) for the full terms. Third-party components and assets distributed with the program remain under their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+TopShelf is freeware: free for personal and commercial use, but resale, commercial redistribution, modified or repackaged builds, removal of notices and misrepresentation of authorship are not permitted. See [LICENSE](LICENSE) for the full terms. Versions v1.0.11 and earlier were previously released under the MIT License; that historical license cannot be revoked. Third-party components and assets distributed with the program remain under their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
