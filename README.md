@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.2-2ea44f" alt="Release v1.1.2"></a>
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.3-2ea44f" alt="Release v1.1.3"></a>
   <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.5 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.1.2-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.2">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.1.3-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.3">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -82,11 +82,11 @@
 
 ---
 
-## 同一 Wi-Fi，拖一下就过去（1.1.2 新增）
+## 同一 Wi-Fi，拖一下就过去（局域网互传）
 
 两台都装了 TopShelf 的 Windows 电脑连在同一个 Wi-Fi / 局域网时，点文件架搜索按钮右侧的**局域网互传**按钮，会打开一个独立窗口；对方设备会出现在窗口的附近设备列表里。把文件、文件夹拖到设备卡片或窗口中间，就会把**副本**发过去。
 
-- **默认关闭**：不打开就不会监听端口、不会广播、不会联网。
+- **默认开启，可一键关闭**：窗口顶栏的开关直接控制互传；关闭后不监听端口、不广播、不联网。
 - **必须配对**：首次发送在两台电脑上输入同一个 6 位配对码；未配对设备不能发送。
 - **源文件不动**：发送端只读源文件；接收端只写接收目录里的新副本，同名文件自动加 `(2)` 后缀，绝不覆盖。
 - **收到不执行**：收到的文件不会自动打开、运行或解压。
@@ -94,15 +94,15 @@
 
 ---
 
-## 下载 v1.1.2
+## 下载 v1.1.3
 
 | 版本 | 适合场景 | 大小 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.60 MiB | [TopShelf-Setup-1.1.2.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) |
-| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.39 MiB | [TopShelf-1.1.2-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) |
-| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.99 MiB | [TopShelf-1.1.2-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) |
+| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.61 MiB | [TopShelf-Setup-1.1.3.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-Setup-1.1.3.exe) |
+| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.39 MiB | [TopShelf-1.1.3-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-1.1.3-portable.exe) |
+| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 103.00 MiB | [TopShelf-1.1.3-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-1.1.3-win-x64.zip) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt)
+校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/SHA256SUMS.txt)
 
 ### 下载慢？使用加速镜像
 
@@ -110,10 +110,10 @@
 
 | 文件 | 推荐镜像 | 备用镜像 |
 | :--- | :--- | :--- |
-| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) |
-| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) |
-| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) |
-| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-Setup-1.1.3.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-Setup-1.1.3.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-1.1.3-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-1.1.3-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-1.1.3-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/TopShelf-1.1.3-win-x64.zip) |
+| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/SHA256SUMS.txt) |
 
 ### 应该选哪个？
 
@@ -188,7 +188,7 @@ macOS 版与 Windows 版共享同一套代码和界面，按下面的方式安�
 <details>
 <summary><b>局域网互传会把源文件移走吗？需要联网吗？</b></summary>
 <br>
-不会。发送端只读取源文件，接收端写入的是一份新副本；同名文件自动加序号，不覆盖。互传只在同一私有 Wi-Fi / 局域网内点对点进行，不经过开发者服务器，也不需要账号。功能默认关闭，关闭时不监听端口、不广播。
+不会。发送端只读取源文件，接收端写入的是一份新副本；同名文件自动加序号，不覆盖。互传只在同一私有 Wi-Fi / 局域网内点对点进行，不经过开发者服务器，也不需要账号。功能默认开启，可在互传窗口顶栏随时一键关闭；关闭时不监听端口、不广播。
 </details>
 
 <details>
@@ -222,15 +222,15 @@ macOS 版与 Windows 版共享同一套代码和界面，按下面的方式安�
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.1.2.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.1.3.exe -Algorithm SHA256
 ```
 
-将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
+将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.3/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
 
 ```text
-D11463EFBEB95EA013AB9482123EF6A9E664884B4DDD17D5283477156BC5E84A  TopShelf-Setup-1.1.2.exe
-57FF8B86BD7B67F1E98303064559100AE163822A8F595D122F6174D60A8CA6B4  TopShelf-1.1.2-portable.exe
-97C828D97DEA16B687A3D083919429ED86ACD79B59161AF8564567CC2309BA89  TopShelf-1.1.2-win-x64.zip
+092CDEC32E5297C32B8255BD5E806577653CD980AD38E3EC3FA1D7CD87233528  TopShelf-Setup-1.1.3.exe
+699F1352AF72226AA207263EA5684C146B38A91884D5443CDFE1A6BD34B0296D  TopShelf-1.1.3-portable.exe
+E51FBE2E6CBC63C45F206798328C3CC32C2EEB45CEC253CF56477F31063F90DA  TopShelf-1.1.3-win-x64.zip
 ```
 
 ---
@@ -255,8 +255,8 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 
 ## 版本说明
 
-- 当前版本：**v1.1.2**
-- 发布日期：**2026-12-14**
+- 当前版本：**v1.1.3**
+- 发布日期：**2026-12-15**
 - 发行说明：[docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
 ---
