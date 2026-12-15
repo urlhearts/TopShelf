@@ -11,14 +11,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 10 / 11">
-  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.1-2ea44f" alt="Release v1.1.1"></a>
+  <a href="https://github.com/urlhearts/TopShelf/releases/latest"><img src="https://img.shields.io/badge/release-v1.1.2-2ea44f" alt="Release v1.1.2"></a>
   <img src="https://img.shields.io/badge/size-76.6%20MB-8957e5" alt="76.5 MB">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Freeware-24292f" alt="Freeware license"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/urlhearts/TopShelf/releases/latest">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.1.1-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.1">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD%20TopShelf%20v1.1.2-2ea44f?style=for-the-badge&logo=windows11&logoColor=white" height="44" alt="Download TopShelf v1.1.2">
   </a>
   &nbsp;
   <a href="./docs/USER-GUIDE.md">
@@ -82,7 +82,7 @@
 
 ---
 
-## 同一 Wi-Fi，拖一下就过去（1.1.1 新增）
+## 同一 Wi-Fi，拖一下就过去（1.1.2 新增）
 
 两台都装了 TopShelf 的 Windows 电脑连在同一个 Wi-Fi / 局域网时，点文件架搜索按钮右侧的**局域网互传**按钮，会打开一个独立窗口；对方设备会出现在窗口的附近设备列表里。把文件、文件夹拖到设备卡片或窗口中间，就会把**副本**发过去。
 
@@ -94,15 +94,15 @@
 
 ---
 
-## 下载 v1.1.1
+## 下载 v1.1.2
 
 | 版本 | 适合场景 | 大小 | 下载 |
 | :--- | :--- | ---: | :--- |
-| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.60 MiB | [TopShelf-Setup-1.1.1.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
-| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.39 MiB | [TopShelf-1.1.1-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
-| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.99 MiB | [TopShelf-1.1.1-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
+| **安装版**（推荐） | 日常长期使用，可选安装路径，自动创建桌面和开始菜单快捷方式，启动最快 | 76.60 MiB | [TopShelf-Setup-1.1.2.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) |
+| **便携版** | 不想安装，单个 EXE 运行；每次启动需要先自解压 | 76.39 MiB | [TopShelf-1.1.2-portable.exe](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) |
+| **ZIP 解压版** | 解压一次后直接运行 `TopShelf.exe`，适合绿色部署 | 102.99 MiB | [TopShelf-1.1.2-win-x64.zip](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt)
+校验文件：[SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt)
 
 ### 下载慢？使用加速镜像
 
@@ -110,10 +110,10 @@
 
 | 文件 | 推荐镜像 | 备用镜像 |
 | :--- | :--- | :--- |
-| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-Setup-1.1.1.exe) |
-| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-portable.exe) |
-| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/TopShelf-1.1.1-win-x64.zip) |
-| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) |
+| 安装版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-Setup-1.1.2.exe) |
+| 便携版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-portable.exe) |
+| ZIP 解压版 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/TopShelf-1.1.2-win-x64.zip) |
+| 校验文件 | [加速下载](https://gh.nxnow.top/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) | [备用](https://gh-proxy.com/https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) |
 
 ### 应该选哪个？
 
@@ -222,15 +222,15 @@ macOS 版与 Windows 版共享同一套代码和界面，按下面的方式安�
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\TopShelf-Setup-1.1.1.exe -Algorithm SHA256
+Get-FileHash .\TopShelf-Setup-1.1.2.exe -Algorithm SHA256
 ```
 
-将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.1/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
+将输出的哈希与 [SHA256SUMS.txt](https://github.com/urlhearts/TopShelf/releases/download/v1.1.2/SHA256SUMS.txt) 对照。三个文件的校验值也保存在仓库的 [checksums/SHA256SUMS.txt](checksums/SHA256SUMS.txt)。
 
 ```text
-DC9FCB2973ED4FD2AB04B6DB3CED94FED66A6F41DA17FF98C4F2FB52BEEC4A6C  TopShelf-Setup-1.1.1.exe
-737CDA022476DF67F3145097A9B58472980FEC2BACAC0FB8969BE213487BA4C4  TopShelf-1.1.1-portable.exe
-1D19FE93A9B911931D3DB230AA33870F26ED1B6C83E5F3225D8643935A6F583D  TopShelf-1.1.1-win-x64.zip
+D11463EFBEB95EA013AB9482123EF6A9E664884B4DDD17D5283477156BC5E84A  TopShelf-Setup-1.1.2.exe
+57FF8B86BD7B67F1E98303064559100AE163822A8F595D122F6174D60A8CA6B4  TopShelf-1.1.2-portable.exe
+97C828D97DEA16B687A3D083919429ED86ACD79B59161AF8564567CC2309BA89  TopShelf-1.1.2-win-x64.zip
 ```
 
 ---
@@ -255,7 +255,7 @@ TopShelf 不需要账号。文件索引、搜索、图标缓存和使用频率�
 
 ## 版本说明
 
-- 当前版本：**v1.1.1**
+- 当前版本：**v1.1.2**
 - 发布日期：**2026-12-14**
 - 发行说明：[docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
