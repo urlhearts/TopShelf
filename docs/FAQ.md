@@ -24,7 +24,7 @@
 
 ### 局域网互传需要账号或云服务器吗？功能默认开启吗？
 
-不需要账号，也不经过开发者服务器。两台 Windows 电脑需在同一私有 IPv4 局域网内，首次使用通过 6 位验证码双向配对，文件点对点传输。
+不需要账号，也不经过开发者服务器。两台 Windows 电脑需在同一私有 IPv4 局域网内，发现对方设备后直接点选或拖入文件即可发送，不需要验证码，文件点对点传输。
 
 从 v1.1.3 起互传默认开启。可在互传窗口顶栏一键关闭；关闭后立即停止监听端口与广播，用户保存的关闭状态重启后仍保持。
 
@@ -36,9 +36,9 @@
 
 保存在 `%APPDATA%\topshelf\clipboard-images`，并作为新项目加入文件架。原剪贴板图片不会被修改；重复粘贴会生成带 `(2)`、`(3)` 后缀的新文件。
 
-### 第一格的 TopShelf 智能文件夹里为什么有 10 个文件？
+### 第一格的 TopShelf 文件夹里为什么有 8 个文件？
 
-它们来自 Windows 本机的使用频率记录（程序启动次数和最近文档），覆盖所有文件类型。新安装从零开始统计；第 11 名及以后不会进入 TopShelf 智能文件夹，但仍可在文件架与搜索中找到。
+它们来自 Windows 本机的使用频率记录（程序启动次数和最近文档），覆盖所有文件类型。新安装从零开始统计；第 9 名及以后不会进入该文件夹，但仍可在文件架与搜索中找到。
 
 ### 安装时提示「未知发布者」怎么办？
 
@@ -76,7 +76,7 @@ Yes. Press `Tab` or `Ctrl + K` to open the action bar. The five file actions are
 
 ### Does LAN transfer need an account or a cloud server? Is it on by default?
 
-No account and no developer server are involved. Both Windows PCs must be on the same private IPv4 LAN. First-time pairing uses a 6-digit code confirmed on both devices, and files transfer peer to peer.
+No account and no developer server are involved. Both Windows PCs must be on the same private IPv4 LAN. Once the other device appears, click it or drag files onto it to send — no verification code is needed, and files transfer peer to peer.
 
 LAN transfer is on by default since v1.1.3. Use the switch in the transfer window's top bar to turn it off; disabling it immediately stops listening and broadcasting, and a saved off state persists across restarts.
 
@@ -88,9 +88,9 @@ No. Name clashes get `(2)`, `(3)` and later suffixes. Transfers use a `.part` te
 
 They are saved to `%APPDATA%\topshelf\clipboard-images` and added to the shelf as a new item. The original clipboard image is left untouched. Repeated pastes get `(2)`, `(3)` suffixes.
 
-### Where do the 10 files in the TopShelf smart folder come from?
+### Where do the 8 files in the TopShelf folder come from?
 
-They come from local Windows usage records (program launch counts and recent documents) and cover all file types. Counting starts from zero on a fresh install. Anything ranked 11th or lower stays out of the TopShelf smart folder but remains discoverable on the shelf and in search.
+They come from local Windows usage records (program launch counts and recent documents) and cover all file types. Counting starts from zero on a fresh install. Anything ranked 9th or lower stays out of the folder but remains discoverable on the shelf and in search.
 
 ### What should I do if Windows shows "Unknown publisher"?
 
