@@ -42,9 +42,9 @@
 | 半透明文件架固定在工作区右上角。点网页、输入、`Alt+Tab` 都不会自动收起；只有再次按 `F3`、点关闭或从托盘收起才会隐藏。 | 点顶部 `+` 最多新建 12 个自定义区域，每个区域可独立命名、配色和排序。每区 4 列网格自动换行，根架不限数量，超过 3 行在面板内滚动；只保存路径，不移动、不覆盖原文件。 | 中文、拼音全拼、拼音首字母、路径片段都能搜，最多 50 条结果；第一格固定为 **TopShelf 文件夹**，显示 Windows 使用频率最高的 8 个文件（首次安装从零开始）；支持键盘操作与 `Space` 快速预览。 | 不注册账号、不收集遥测、不上传文件内容或文件列表；局域网互传不经过开发者服务器。 |
 
 <p align="center">
-  <img src="./assets/screenshots/v1.1.3/topshelf-main-zh-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf 主界面示意：按一下 F3，把 Windows 工作文件放到手边">
+  <img src="./assets/screenshots/v1.1.3/topshelf-main-zh-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf 当前版本主界面：按一下 F3，把 Windows 工作文件放到手边">
   <br>
-  <sub>界面示意 · 基于真实 v1.1.3 界面渲染素材制作 · 非实机录屏</sub>
+  <sub>当前版本实机界面截图 · 示例背景合成 · 非实机录屏</sub>
 </p>
 
 ---
@@ -86,9 +86,9 @@
 「固定到最前」用于调整文件架内的显示顺序，不改变磁盘上的文件。
 
 <p align="center">
-  <img src="./assets/screenshots/v1.1.3/topshelf-search-actions-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf 搜索与动作栏示意：示例输入 xmb 命中项目表.xlsx">
+  <img src="./assets/screenshots/v1.1.3/topshelf-search-actions-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf 当前版本搜索界面：示例输入 xm 命中项目表.xlsx">
   <br>
-  <sub>界面示意 · 基于真实 v1.1.3 界面渲染素材制作 · 非实机录屏</sub>
+  <sub>当前版本实机界面截图 · 示例背景合成 · 非实机录屏</sub>
 </p>
 
 ---
@@ -121,9 +121,9 @@
 - **点对点传输**：只走 RFC1918 私有 IPv4 局域网，不经过开发者服务器，不需要账号和云盘。
 
 <p align="center">
-  <img src="./assets/screenshots/v1.1.3/topshelf-lan-demo-960x600-v1.1.3.gif" width="760" alt="TopShelf 早期局域网互传动态示意：旧版 6 位码配对、传输和关闭">
+  <img src="./assets/screenshots/v1.1.3/topshelf-lan-demo-960x600-v1.1.3.gif" width="760" alt="TopShelf 当前版本界面示意循环：主界面、搜索、局域网互传与关闭">
   <br>
-  <sub>早期界面示意（保留旧版 6 位配对画面，仅作历史展示）· 当前版本已取消验证码，点选设备即可发送 · 非实机录屏；设备名与配对码均为合成演示</sub>
+  <sub>当前版本真实界面截图合成循环 · 非实机录屏 · 示例文件名与设备信息为合成演示</sub>
 </p>
 
 ---

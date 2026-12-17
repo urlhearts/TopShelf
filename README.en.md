@@ -43,9 +43,9 @@
 | The translucent shelf stays pinned to the top-right of your work area. Clicking a web page, typing or pressing `Alt+Tab` will not dismiss it; only `F3`, Close or the tray command hides it. | Click `+` to create up to 12 custom regions, each with its own name, colour and item order. Every region uses an auto-wrapping 4-column grid with no item limit at the root shelf and scrolling after 3 rows. Paths are stored as references; source files are never moved or overwritten. | Search Chinese names, full pinyin, pinyin initials and path fragments, with up to 50 results. The first cell is the **TopShelf folder**, showing the 8 most-used files from Windows' local usage records (empty on first install). Keyboard navigation and `Space` quick preview are built in. | No sign-up, no telemetry, no uploads of file contents or file lists. LAN transfers are peer-to-peer and never route through a developer server. |
 
 <p align="center">
-  <img src="./assets/screenshots/v1.1.3/topshelf-main-en-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf interface illustration: Press F3. Your Windows file shelf stays right where you need it.">
+  <img src="./assets/screenshots/v1.1.3/topshelf-main-en-1920x1080-v1.1.3.jpg" width="900" alt="Current TopShelf main interface: Press F3. Your Windows file shelf stays right where you need it.">
   <br>
-  <sub>Interface illustration — rendered from the real v1.1.3 interface · not a live screen recording</sub>
+  <sub>Current UI capture · illustrative background · not a live screen recording</sub>
 </p>
 
 ---
@@ -116,15 +116,15 @@ Install TopShelf on two Windows PCs on the same Wi-Fi / LAN, click the **LAN tra
 - **Peer to peer**: private RFC1918 IPv4 LAN only, with no developer server, account or cloud drive.
 
 <p align="center">
-  <img src="./assets/screenshots/v1.1.3/topshelf-lan-en-1920x1080-v1.1.3.jpg" width="900" alt="TopShelf v1.1.3 LAN transfer interface illustration">
+  <img src="./assets/screenshots/v1.1.3/topshelf-lan-en-1920x1080-v1.1.3.jpg" width="900" alt="Current TopShelf LAN transfer window with automatic discovery and no verification code">
   <br>
-  <sub>Archived interface illustration — not a live screen recording. Labels in this image may differ from the current build.</sub>
+  <sub>Current UI capture · illustrative background · not a live screen recording</sub>
 </p>
 
 <p align="center">
-  <img src="./assets/screenshots/v1.1.3/topshelf-lan-demo-960x600-v1.1.3.gif" width="720" alt="TopShelf early LAN transfer demo: the old 6-digit pairing flow, transfer and switch off">
+  <img src="./assets/screenshots/v1.1.3/topshelf-lan-demo-960x600-v1.1.3.gif" width="720" alt="TopShelf current interface loop: shelf, search, LAN transfer and switch off">
   <br>
-  <sub>Early interface illustration showing the retired 6-digit pairing flow for historical context only. Current builds require no verification code: click a device and send. Not a live screen recording; device names and the pairing code are synthetic examples.</sub>
+  <sub>Current UI captures assembled as a loop · not a live screen recording · sample file and device names are synthetic</sub>
 </p>
 
 ---
